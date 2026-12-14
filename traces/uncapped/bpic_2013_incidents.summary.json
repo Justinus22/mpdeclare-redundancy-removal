@@ -1,0 +1,14 @@
+{
+  "catalog": "bpic_2013_incidents",
+  "reduce_in": 449,
+  "verdicted": 20,
+  "kept": 13,
+  "dropped": 7,
+  "deferred": 0,
+  "not_reached": 429,
+  "redundancy_full_partial": 0.0156,
+  "last_verdict_rel_ms": 266780.564,
+  "reduced_records": 442,
+  "completed": false,
+  "timed_out": true
+}

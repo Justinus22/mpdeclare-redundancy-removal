@@ -1,0 +1,15 @@
+{
+  "catalog": "bpic_2017",
+  "config": "revisit",
+  "reduce_in": 1124,
+  "kept": 375,
+  "dropped": 749,
+  "held_back": 0,
+  "deferred_kept": 333,
+  "coverage": 0.7037,
+  "redundancy_full": 0.6664,
+  "abort_reason": "state-cap-trip",
+  "reduce_runtime_ms": 369261,
+  "reduced_records": 375,
+  "completed": true
+}

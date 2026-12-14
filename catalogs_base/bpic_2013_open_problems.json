@@ -1,0 +1,3514 @@
+[
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.9987789987789988,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 0
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.15762273901808785,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event org:group",
+        "operator": "==",
+        "value": "Org line G3"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 1
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.20930232558139536,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event org:group",
+        "operator": "==",
+        "value": "Org line G4"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 2
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 0.9868421052631579,
+    "conditional_confidence": 0.1937984496124031,
+    "case_support": 0.9987789987789988,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event org:group",
+        "operator": "==",
+        "value": "Org line A2"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 3
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.37209302325581395,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event org:group",
+        "operator": "==",
+        "value": "Org line C"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 4
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 0.9954954954954955,
+    "conditional_confidence": 0.5710594315245479,
+    "case_support": 0.9987789987789988,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event resource country",
+        "operator": "==",
+        "value": "Sweden"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 5
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.19638242894056848,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event resource country",
+        "operator": "==",
+        "value": "POLAND"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 6
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.12403100775193798,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event resource country",
+        "operator": "==",
+        "value": "INDIA"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 7
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.165374677002584,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event org:resource",
+        "operator": "==",
+        "value": "Ewa"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 8
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 0.9974160206718347,
+    "conditional_confidence": 0.9974160206718347,
+    "case_support": 0.9987789987789988,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event lifecycle:transition",
+        "operator": "==",
+        "value": "Closed"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 9
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.14987080103359174,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event oranization country",
+        "operator": "==",
+        "value": "in"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 10
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 0.9945054945054945,
+    "conditional_confidence": 0.46770025839793283,
+    "case_support": 0.9987789987789988,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event oranization country",
+        "operator": "==",
+        "value": "se"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 11
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.2713178294573643,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event oranization country",
+        "operator": "==",
+        "value": "us"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 12
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 0.9950738916256158,
+    "conditional_confidence": 0.5219638242894057,
+    "case_support": 0.9987789987789988,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event impact",
+        "operator": "==",
+        "value": "Medium"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 13
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.10335917312661498,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event impact",
+        "operator": "==",
+        "value": "Major"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 14
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.25064599483204136,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event impact",
+        "operator": "==",
+        "value": "High"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 15
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.12144702842377261,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event impact",
+        "operator": "==",
+        "value": "Low"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 16
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.16795865633074936,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event product",
+        "operator": "==",
+        "value": "PROD98"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 17
+  },
+  {
+    "plain_support": 0.4509803921568627,
+    "conditional_support": 0.33333333333333337,
+    "conditional_confidence": 0.10309930423782418,
+    "case_support": 0.7924297924297924,
+    "triggers": [
+      "discriminative"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "event org:group",
+        "operator": "==",
+        "value": "Org line A2"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 18
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.9987789987789988,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 19
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.37209302325581395,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event org:group",
+        "operator": "==",
+        "value": "Org line C"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 20
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 0.9868421052631579,
+    "conditional_confidence": 0.1937984496124031,
+    "case_support": 0.9987789987789988,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event org:group",
+        "operator": "==",
+        "value": "Org line A2"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 21
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.15762273901808785,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event org:group",
+        "operator": "==",
+        "value": "Org line G3"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 22
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.20930232558139536,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event org:group",
+        "operator": "==",
+        "value": "Org line G4"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 23
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.12403100775193798,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event resource country",
+        "operator": "==",
+        "value": "INDIA"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 24
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.19638242894056848,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event resource country",
+        "operator": "==",
+        "value": "POLAND"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 25
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 0.9954954954954955,
+    "conditional_confidence": 0.5710594315245479,
+    "case_support": 0.9987789987789988,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event resource country",
+        "operator": "==",
+        "value": "Sweden"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 26
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.165374677002584,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event org:resource",
+        "operator": "==",
+        "value": "Ewa"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 27
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 0.9974160206718347,
+    "conditional_confidence": 0.9974160206718347,
+    "case_support": 0.9987789987789988,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event lifecycle:transition",
+        "operator": "==",
+        "value": "Closed"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 28
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 0.9945054945054945,
+    "conditional_confidence": 0.46770025839793283,
+    "case_support": 0.9987789987789988,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event oranization country",
+        "operator": "==",
+        "value": "se"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 29
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.2713178294573643,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event oranization country",
+        "operator": "==",
+        "value": "us"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 30
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.14987080103359174,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event oranization country",
+        "operator": "==",
+        "value": "in"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 31
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.25064599483204136,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event impact",
+        "operator": "==",
+        "value": "High"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 32
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.12144702842377261,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event impact",
+        "operator": "==",
+        "value": "Low"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 33
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.10335917312661498,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event impact",
+        "operator": "==",
+        "value": "Major"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 34
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 0.9950738916256158,
+    "conditional_confidence": 0.5219638242894057,
+    "case_support": 0.9987789987789988,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event impact",
+        "operator": "==",
+        "value": "Medium"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 35
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.16795865633074936,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event product",
+        "operator": "==",
+        "value": "PROD98"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 36
+  },
+  {
+    "plain_support": 0.5584349593495934,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.4554334554334554,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 37
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.9987789987789988,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 38
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 0.9868421052631579,
+    "conditional_confidence": 0.1937984496124031,
+    "case_support": 0.9987789987789988,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event org:group",
+        "operator": "==",
+        "value": "Org line A2"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 39
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.15762273901808785,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event org:group",
+        "operator": "==",
+        "value": "Org line G3"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 40
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.20930232558139536,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event org:group",
+        "operator": "==",
+        "value": "Org line G4"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 41
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.37209302325581395,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event org:group",
+        "operator": "==",
+        "value": "Org line C"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 42
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.12403100775193798,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event resource country",
+        "operator": "==",
+        "value": "INDIA"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 43
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.19638242894056848,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event resource country",
+        "operator": "==",
+        "value": "POLAND"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 44
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 0.9954954954954955,
+    "conditional_confidence": 0.5710594315245479,
+    "case_support": 0.9987789987789988,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event resource country",
+        "operator": "==",
+        "value": "Sweden"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 45
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.165374677002584,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event org:resource",
+        "operator": "==",
+        "value": "Ewa"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 46
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 0.9974160206718347,
+    "conditional_confidence": 0.9974160206718347,
+    "case_support": 0.9987789987789988,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event lifecycle:transition",
+        "operator": "==",
+        "value": "Closed"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 47
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.14987080103359174,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event oranization country",
+        "operator": "==",
+        "value": "in"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 48
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 0.9945054945054945,
+    "conditional_confidence": 0.46770025839793283,
+    "case_support": 0.9987789987789988,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event oranization country",
+        "operator": "==",
+        "value": "se"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 49
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.2713178294573643,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event oranization country",
+        "operator": "==",
+        "value": "us"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 50
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 0.9950738916256158,
+    "conditional_confidence": 0.5219638242894057,
+    "case_support": 0.9987789987789988,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event impact",
+        "operator": "==",
+        "value": "Medium"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 51
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.10335917312661498,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event impact",
+        "operator": "==",
+        "value": "Major"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 52
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.25064599483204136,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event impact",
+        "operator": "==",
+        "value": "High"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 53
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.12144702842377261,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event impact",
+        "operator": "==",
+        "value": "Low"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 54
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.16795865633074936,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event product",
+        "operator": "==",
+        "value": "PROD98"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 55
+  },
+  {
+    "plain_support": 0.17014547754585707,
+    "conditional_support": 0.2890173410404624,
+    "conditional_confidence": 0.1265022137887413,
+    "case_support": 0.6495726495726496,
+    "triggers": [
+      "discriminative"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "event org:group",
+        "operator": "==",
+        "value": "Org line C"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 56
+  },
+  {
+    "plain_support": 0.7023498694516972,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.8901098901098901,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 57
+  },
+  {
+    "plain_support": 0.7023498694516972,
+    "conditional_support": 0.851063829787234,
+    "conditional_confidence": 0.10443864229765014,
+    "case_support": 0.9914529914529915,
+    "triggers": [
+      "descriptive",
+      "discriminative"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event org:group",
+        "operator": "==",
+        "value": "Org line A2"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 58
+  },
+  {
+    "plain_support": 0.7023498694516972,
+    "conditional_support": 0.7023255813953488,
+    "conditional_confidence": 0.39425587467362927,
+    "case_support": 0.9365079365079365,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event resource country",
+        "operator": "==",
+        "value": "Sweden"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 59
+  },
+  {
+    "plain_support": 0.7023498694516972,
+    "conditional_support": 0.8333333333333334,
+    "conditional_confidence": 0.10443864229765012,
+    "case_support": 0.9914529914529915,
+    "triggers": [
+      "descriptive",
+      "discriminative"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event resource country",
+        "operator": "==",
+        "value": "Belgium"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 60
+  },
+  {
+    "plain_support": 0.7023498694516972,
+    "conditional_support": 0.5857142857142856,
+    "conditional_confidence": 0.10704960835509136,
+    "case_support": 0.9731379731379731,
+    "triggers": [
+      "discriminative"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event org:role",
+        "operator": "==",
+        "value": "C_6"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 61
+  },
+  {
+    "plain_support": 0.7023498694516972,
+    "conditional_support": 0.7023498694516972,
+    "conditional_confidence": 0.7023498694516972,
+    "case_support": 0.8901098901098901,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event lifecycle:transition",
+        "operator": "==",
+        "value": "Awaiting Assignment"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 62
+  },
+  {
+    "plain_support": 0.7023498694516972,
+    "conditional_support": 0.7062146892655368,
+    "conditional_confidence": 0.3263707571801567,
+    "case_support": 0.9548229548229549,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event oranization country",
+        "operator": "==",
+        "value": "se"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 63
+  },
+  {
+    "plain_support": 0.7023498694516972,
+    "conditional_support": 0.8913043478260869,
+    "conditional_confidence": 0.10704960835509138,
+    "case_support": 0.9938949938949939,
+    "triggers": [
+      "descriptive",
+      "discriminative"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event oranization country",
+        "operator": "==",
+        "value": "be"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 64
+  },
+  {
+    "plain_support": 0.7023498694516972,
+    "conditional_support": 0.7093596059113301,
+    "conditional_confidence": 0.37597911227154046,
+    "case_support": 0.945054945054945,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event impact",
+        "operator": "==",
+        "value": "Medium"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 65
+  },
+  {
+    "plain_support": 0.7023498694516972,
+    "conditional_support": 0.7444444444444445,
+    "conditional_confidence": 0.17493472584856398,
+    "case_support": 0.9792429792429792,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event product",
+        "operator": "==",
+        "value": "PROD802"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 66
+  },
+  {
+    "plain_support": 0.21631878557874762,
+    "conditional_support": 0.3670520231213873,
+    "conditional_confidence": 0.16065781151170144,
+    "case_support": 0.6703296703296703,
+    "triggers": [
+      "discriminative"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "event org:group",
+        "operator": "==",
+        "value": "Org line C"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 67
+  },
+  {
+    "plain_support": 0.825065274151436,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.927960927960928,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 68
+  },
+  {
+    "plain_support": 0.825065274151436,
+    "conditional_support": 0.851063829787234,
+    "conditional_confidence": 0.10443864229765014,
+    "case_support": 0.9914529914529915,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event org:group",
+        "operator": "==",
+        "value": "Org line A2"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 69
+  },
+  {
+    "plain_support": 0.825065274151436,
+    "conditional_support": 0.8379310344827586,
+    "conditional_confidence": 0.6344647519582246,
+    "case_support": 0.9487179487179487,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event org:group",
+        "operator": "==",
+        "value": "Org line C"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 70
+  },
+  {
+    "plain_support": 0.825065274151436,
+    "conditional_support": 0.8958333333333334,
+    "conditional_confidence": 0.11227154046997388,
+    "case_support": 0.9938949938949939,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event resource country",
+        "operator": "==",
+        "value": "Belgium"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 71
+  },
+  {
+    "plain_support": 0.825065274151436,
+    "conditional_support": 0.8651162790697674,
+    "conditional_confidence": 0.4856396866840731,
+    "case_support": 0.9682539682539683,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event resource country",
+        "operator": "==",
+        "value": "Sweden"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 72
+  },
+  {
+    "plain_support": 0.825065274151436,
+    "conditional_support": 0.8202247191011236,
+    "conditional_confidence": 0.1906005221932115,
+    "case_support": 0.9841269841269841,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event org:role",
+        "operator": "==",
+        "value": "E_10"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 73
+  },
+  {
+    "plain_support": 0.825065274151436,
+    "conditional_support": 0.8428571428571429,
+    "conditional_confidence": 0.15404699738903394,
+    "case_support": 0.9902319902319903,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event org:role",
+        "operator": "==",
+        "value": "C_6"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 74
+  },
+  {
+    "plain_support": 0.825065274151436,
+    "conditional_support": 0.825065274151436,
+    "conditional_confidence": 0.825065274151436,
+    "case_support": 0.927960927960928,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event lifecycle:transition",
+        "operator": "==",
+        "value": "Awaiting Assignment"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 75
+  },
+  {
+    "plain_support": 0.825065274151436,
+    "conditional_support": 0.864406779661017,
+    "conditional_confidence": 0.39947780678851175,
+    "case_support": 0.9768009768009768,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event oranization country",
+        "operator": "==",
+        "value": "se"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 76
+  },
+  {
+    "plain_support": 0.825065274151436,
+    "conditional_support": 0.734375,
+    "conditional_confidence": 0.1227154046997389,
+    "case_support": 0.9816849816849816,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event oranization country",
+        "operator": "==",
+        "value": "in"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 77
+  },
+  {
+    "plain_support": 0.825065274151436,
+    "conditional_support": 0.8913043478260869,
+    "conditional_confidence": 0.10704960835509138,
+    "case_support": 0.9938949938949939,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event oranization country",
+        "operator": "==",
+        "value": "be"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 78
+  },
+  {
+    "plain_support": 0.825065274151436,
+    "conditional_support": 0.7980295566502463,
+    "conditional_confidence": 0.42297650130548303,
+    "case_support": 0.9597069597069597,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event impact",
+        "operator": "==",
+        "value": "Medium"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 79
+  },
+  {
+    "plain_support": 0.825065274151436,
+    "conditional_support": 0.8571428571428572,
+    "conditional_confidence": 0.2976501305483029,
+    "case_support": 0.9768009768009768,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event impact",
+        "operator": "==",
+        "value": "High"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 80
+  },
+  {
+    "plain_support": 0.825065274151436,
+    "conditional_support": 0.9777777777777777,
+    "conditional_confidence": 0.2297650130548303,
+    "case_support": 0.9975579975579976,
+    "triggers": [
+      "descriptive",
+      "discriminative"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event product",
+        "operator": "==",
+        "value": "PROD802"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 81
+  },
+  {
+    "plain_support": 0.17014547754585707,
+    "conditional_support": 0.2890173410404624,
+    "conditional_confidence": 0.1265022137887413,
+    "case_support": 0.6495726495726496,
+    "triggers": [
+      "discriminative"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "event org:group",
+        "operator": "==",
+        "value": "Org line C"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 82
+  },
+  {
+    "plain_support": 0.7023498694516972,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.8901098901098901,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 83
+  },
+  {
+    "plain_support": 0.7023498694516972,
+    "conditional_support": 0.851063829787234,
+    "conditional_confidence": 0.10443864229765014,
+    "case_support": 0.9914529914529915,
+    "triggers": [
+      "descriptive",
+      "discriminative"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event org:group",
+        "operator": "==",
+        "value": "Org line A2"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 84
+  },
+  {
+    "plain_support": 0.7023498694516972,
+    "conditional_support": 0.7023255813953488,
+    "conditional_confidence": 0.39425587467362927,
+    "case_support": 0.9401709401709402,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event resource country",
+        "operator": "==",
+        "value": "Sweden"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 85
+  },
+  {
+    "plain_support": 0.7023498694516972,
+    "conditional_support": 0.8333333333333334,
+    "conditional_confidence": 0.10443864229765012,
+    "case_support": 0.9914529914529915,
+    "triggers": [
+      "descriptive",
+      "discriminative"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event resource country",
+        "operator": "==",
+        "value": "Belgium"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 86
+  },
+  {
+    "plain_support": 0.7023498694516972,
+    "conditional_support": 0.5857142857142856,
+    "conditional_confidence": 0.10704960835509136,
+    "case_support": 0.9865689865689866,
+    "triggers": [
+      "discriminative"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event org:role",
+        "operator": "==",
+        "value": "C_6"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 87
+  },
+  {
+    "plain_support": 0.7023498694516972,
+    "conditional_support": 0.7023498694516972,
+    "conditional_confidence": 0.7023498694516972,
+    "case_support": 0.8901098901098901,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event lifecycle:transition",
+        "operator": "==",
+        "value": "Awaiting Assignment"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 88
+  },
+  {
+    "plain_support": 0.7023498694516972,
+    "conditional_support": 0.8913043478260869,
+    "conditional_confidence": 0.10704960835509138,
+    "case_support": 0.9938949938949939,
+    "triggers": [
+      "descriptive",
+      "discriminative"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event oranization country",
+        "operator": "==",
+        "value": "be"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 89
+  },
+  {
+    "plain_support": 0.7023498694516972,
+    "conditional_support": 0.7062146892655368,
+    "conditional_confidence": 0.3263707571801567,
+    "case_support": 0.9548229548229549,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event oranization country",
+        "operator": "==",
+        "value": "se"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 90
+  },
+  {
+    "plain_support": 0.7023498694516972,
+    "conditional_support": 0.7093596059113301,
+    "conditional_confidence": 0.37597911227154046,
+    "case_support": 0.945054945054945,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event impact",
+        "operator": "==",
+        "value": "Medium"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 91
+  },
+  {
+    "plain_support": 0.7023498694516972,
+    "conditional_support": 0.7444444444444445,
+    "conditional_confidence": 0.17493472584856398,
+    "case_support": 0.9792429792429792,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event product",
+        "operator": "==",
+        "value": "PROD802"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 92
+  },
+  {
+    "plain_support": 0.6135770234986946,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.8595848595848596,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Queued"
+      ],
+      "target_events": [
+        "Accepted"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 93
+  },
+  {
+    "plain_support": 0.6135770234986946,
+    "conditional_support": 0.703125,
+    "conditional_confidence": 0.1174934725848564,
+    "case_support": 0.9829059829059829,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Queued"
+      ],
+      "target_events": [
+        "Accepted"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "event oranization country",
+        "operator": "==",
+        "value": "in"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 94
+  },
+  {
+    "plain_support": 0.7284595300261096,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.8864468864468864,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Queued"
+      ],
+      "target_events": [
+        "Accepted"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 95
+  },
+  {
+    "plain_support": 0.7284595300261096,
+    "conditional_support": 0.7241379310344828,
+    "conditional_confidence": 0.5483028720626631,
+    "case_support": 0.9157509157509157,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Queued"
+      ],
+      "target_events": [
+        "Accepted"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "event org:group",
+        "operator": "==",
+        "value": "Org line C"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 96
+  },
+  {
+    "plain_support": 0.7284595300261096,
+    "conditional_support": 0.7302325581395348,
+    "conditional_confidence": 0.40992167101827676,
+    "case_support": 0.938949938949939,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Queued"
+      ],
+      "target_events": [
+        "Accepted"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "event resource country",
+        "operator": "==",
+        "value": "Sweden"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 97
+  },
+  {
+    "plain_support": 0.7284595300261096,
+    "conditional_support": 0.7571428571428571,
+    "conditional_confidence": 0.13838120104438642,
+    "case_support": 0.9804639804639804,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Queued"
+      ],
+      "target_events": [
+        "Accepted"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "event org:role",
+        "operator": "==",
+        "value": "C_6"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 98
+  },
+  {
+    "plain_support": 0.7284595300261096,
+    "conditional_support": 0.7865168539325843,
+    "conditional_confidence": 0.18276762402088773,
+    "case_support": 0.9804639804639804,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Queued"
+      ],
+      "target_events": [
+        "Accepted"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "event org:role",
+        "operator": "==",
+        "value": "E_10"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 99
+  },
+  {
+    "plain_support": 0.7284595300261096,
+    "conditional_support": 0.7284595300261096,
+    "conditional_confidence": 0.7284595300261096,
+    "case_support": 0.8864468864468864,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Queued"
+      ],
+      "target_events": [
+        "Accepted"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "event lifecycle:transition",
+        "operator": "==",
+        "value": "Awaiting Assignment"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 100
+  },
+  {
+    "plain_support": 0.7284595300261096,
+    "conditional_support": 0.875,
+    "conditional_confidence": 0.1462140992167102,
+    "case_support": 0.9902319902319903,
+    "triggers": [
+      "descriptive",
+      "discriminative"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Queued"
+      ],
+      "target_events": [
+        "Accepted"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "event oranization country",
+        "operator": "==",
+        "value": "in"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 101
+  },
+  {
+    "plain_support": 0.7284595300261096,
+    "conditional_support": 0.7142857142857143,
+    "conditional_confidence": 0.3785900783289817,
+    "case_support": 0.9328449328449329,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Queued"
+      ],
+      "target_events": [
+        "Accepted"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "event impact",
+        "operator": "==",
+        "value": "Medium"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 102
+  },
+  {
+    "plain_support": 0.7284595300261096,
+    "conditional_support": 0.7443609022556391,
+    "conditional_confidence": 0.2584856396866841,
+    "case_support": 0.9682539682539683,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Queued"
+      ],
+      "target_events": [
+        "Accepted"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "event impact",
+        "operator": "==",
+        "value": "High"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 103
+  },
+  {
+    "plain_support": 0.7284595300261096,
+    "conditional_support": 0.7444444444444445,
+    "conditional_confidence": 0.17493472584856398,
+    "case_support": 0.9792429792429792,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Queued"
+      ],
+      "target_events": [
+        "Accepted"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "event product",
+        "operator": "==",
+        "value": "PROD802"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 104
+  },
+  {
+    "plain_support": 0.2283364958886781,
+    "conditional_support": 0.35838150289017345,
+    "conditional_confidence": 0.15686274509803924,
+    "case_support": 0.6349206349206349,
+    "triggers": [
+      "discriminative"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Queued"
+      ],
+      "target_events": [
+        "Accepted"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event org:group",
+        "operator": "==",
+        "value": "Org line C"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 105
+  },
+  {
+    "plain_support": 0.6135770234986946,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.8595848595848596,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Queued"
+      ],
+      "target_events": [
+        "Accepted"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 106
+  },
+  {
+    "plain_support": 0.6135770234986946,
+    "conditional_support": 0.703125,
+    "conditional_confidence": 0.1174934725848564,
+    "case_support": 0.9829059829059829,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Queued"
+      ],
+      "target_events": [
+        "Accepted"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "event oranization country",
+        "operator": "==",
+        "value": "in"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 107
+  },
+  {
+    "plain_support": 0.31592689295039167,
+    "conditional_support": 0.71875,
+    "conditional_confidence": 0.12010443864229765,
+    "case_support": 0.9841269841269841,
+    "triggers": [
+      "descriptive",
+      "discriminative"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Queued"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "event oranization country",
+        "operator": "==",
+        "value": "in"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 108
+  },
+  {
+    "plain_support": 0.2093023255813954,
+    "conditional_support": 0.3680555555555556,
+    "conditional_confidence": 0.13695090439276486,
+    "case_support": 0.8998778998778999,
+    "triggers": [
+      "discriminative"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Queued"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event org:group",
+        "operator": "==",
+        "value": "Org line C"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 109
+  },
+  {
+    "plain_support": 0.19121447028423777,
+    "conditional_support": 0.33333333333333337,
+    "conditional_confidence": 0.124031007751938,
+    "case_support": 0.894993894993895,
+    "triggers": [
+      "discriminative"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Queued"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "event org:group",
+        "operator": "==",
+        "value": "Org line C"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 110
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 0.8914728682170543,
+    "conditional_confidence": 0.8914728682170543,
+    "case_support": 0.9499389499389499,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 157
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 0.9560723514211886,
+    "conditional_confidence": 0.9560723514211886,
+    "case_support": 0.9792429792429792,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 158
+  },
+  {
+    "plain_support": 0.5584349593495934,
+    "conditional_support": 0.5152439024390244,
+    "conditional_confidence": 0.5152439024390244,
+    "case_support": 0.39438339438339437,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 159
+  },
+  {
+    "plain_support": 0.9974160206718347,
+    "conditional_support": 0.9431524547803618,
+    "conditional_confidence": 0.9431524547803618,
+    "case_support": 0.9743589743589743,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Completed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 160
+  },
+  {
+    "plain_support": 0.7023498694516972,
+    "conditional_support": 0.6475195822454308,
+    "conditional_confidence": 0.6475195822454308,
+    "case_support": 0.8705738705738706,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 161
+  },
+  {
+    "plain_support": 0.825065274151436,
+    "conditional_support": 0.7963446475195822,
+    "conditional_confidence": 0.7963446475195822,
+    "case_support": 0.9145299145299145,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 162
+  },
+  {
+    "plain_support": 0.7023498694516972,
+    "conditional_support": 0.6579634464751958,
+    "conditional_confidence": 0.6579634464751958,
+    "case_support": 0.8742368742368742,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Accepted"
+      ],
+      "target_events": [
+        "Queued"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 163
+  },
+  {
+    "plain_support": 0.6135770234986946,
+    "conditional_support": 0.556135770234987,
+    "conditional_confidence": 0.556135770234987,
+    "case_support": 0.8412698412698413,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Queued"
+      ],
+      "target_events": [
+        "Accepted"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 164
+  },
+  {
+    "plain_support": 0.7284595300261096,
+    "conditional_support": 0.6814621409921671,
+    "conditional_confidence": 0.6814621409921671,
+    "case_support": 0.8705738705738706,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Queued"
+      ],
+      "target_events": [
+        "Accepted"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 165
+  },
+  {
+    "plain_support": 0.6135770234986946,
+    "conditional_support": 0.5639686684073106,
+    "conditional_confidence": 0.5639686684073106,
+    "case_support": 0.8412698412698413,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Queued"
+      ],
+      "target_events": [
+        "Accepted"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 166
+  },
+  {
+    "plain_support": 0.9768009768009768,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.9768009768009768,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "unary_constraint",
+      "type": "Existence",
+      "events": [
+        "Accepted"
+      ],
+      "n": 1,
+      "activation_condition": null
+    },
+    "emit_idx": 167
+  },
+  {
+    "plain_support": 0.9768009768009768,
+    "conditional_support": 0.9894179894179894,
+    "conditional_confidence": 0.4566544566544567,
+    "case_support": 0.45665445665445664,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "unary_constraint",
+      "type": "Existence",
+      "events": [
+        "Accepted"
+      ],
+      "n": 1,
+      "activation_condition": {
+        "attribute": "event oranization country",
+        "operator": "==",
+        "value": "se"
+      }
+    },
+    "emit_idx": 168
+  },
+  {
+    "plain_support": 0.9768009768009768,
+    "conditional_support": 0.9712230215827338,
+    "conditional_confidence": 0.16483516483516483,
+    "case_support": 0.16483516483516483,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "unary_constraint",
+      "type": "Existence",
+      "events": [
+        "Accepted"
+      ],
+      "n": 1,
+      "activation_condition": {
+        "attribute": "event oranization country",
+        "operator": "==",
+        "value": "us"
+      }
+    },
+    "emit_idx": 169
+  },
+  {
+    "plain_support": 0.9768009768009768,
+    "conditional_support": 0.9711111111111111,
+    "conditional_confidence": 0.5335775335775337,
+    "case_support": 0.5335775335775336,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "unary_constraint",
+      "type": "Existence",
+      "events": [
+        "Accepted"
+      ],
+      "n": 1,
+      "activation_condition": {
+        "attribute": "event impact",
+        "operator": "==",
+        "value": "Medium"
+      }
+    },
+    "emit_idx": 170
+  },
+  {
+    "plain_support": 0.9768009768009768,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.14652014652014653,
+    "case_support": 0.14652014652014653,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "unary_constraint",
+      "type": "Existence",
+      "events": [
+        "Accepted"
+      ],
+      "n": 1,
+      "activation_condition": {
+        "attribute": "event impact",
+        "operator": "==",
+        "value": "Low"
+      }
+    },
+    "emit_idx": 171
+  },
+  {
+    "plain_support": 0.9768009768009768,
+    "conditional_support": 0.9693877551020408,
+    "conditional_confidence": 0.231990231990232,
+    "case_support": 0.231990231990232,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "unary_constraint",
+      "type": "Existence",
+      "events": [
+        "Accepted"
+      ],
+      "n": 1,
+      "activation_condition": {
+        "attribute": "event impact",
+        "operator": "==",
+        "value": "High"
+      }
+    },
+    "emit_idx": 172
+  },
+  {
+    "plain_support": 0.9267399267399268,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.9267399267399268,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "unary_constraint",
+      "type": "Init",
+      "events": [
+        "Accepted"
+      ],
+      "n": 1,
+      "activation_condition": null
+    },
+    "emit_idx": 173
+  },
+  {
+    "plain_support": 0.9267399267399268,
+    "conditional_support": 0.9136690647482014,
+    "conditional_confidence": 0.15506715506715507,
+    "case_support": 0.15506715506715507,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "unary_constraint",
+      "type": "Init",
+      "events": [
+        "Accepted"
+      ],
+      "n": 1,
+      "activation_condition": {
+        "attribute": "event oranization country",
+        "operator": "==",
+        "value": "us"
+      }
+    },
+    "emit_idx": 174
+  },
+  {
+    "plain_support": 0.9267399267399268,
+    "conditional_support": 0.9470899470899471,
+    "conditional_confidence": 0.4371184371184371,
+    "case_support": 0.4371184371184371,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "unary_constraint",
+      "type": "Init",
+      "events": [
+        "Accepted"
+      ],
+      "n": 1,
+      "activation_condition": {
+        "attribute": "event oranization country",
+        "operator": "==",
+        "value": "se"
+      }
+    },
+    "emit_idx": 175
+  },
+  {
+    "plain_support": 0.9267399267399268,
+    "conditional_support": 0.9244444444444444,
+    "conditional_confidence": 0.5079365079365079,
+    "case_support": 0.5079365079365079,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "unary_constraint",
+      "type": "Init",
+      "events": [
+        "Accepted"
+      ],
+      "n": 1,
+      "activation_condition": {
+        "attribute": "event impact",
+        "operator": "==",
+        "value": "Medium"
+      }
+    },
+    "emit_idx": 176
+  },
+  {
+    "plain_support": 0.9267399267399268,
+    "conditional_support": 0.9916666666666667,
+    "conditional_confidence": 0.1452991452991453,
+    "case_support": 0.1452991452991453,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "unary_constraint",
+      "type": "Init",
+      "events": [
+        "Accepted"
+      ],
+      "n": 1,
+      "activation_condition": {
+        "attribute": "event impact",
+        "operator": "==",
+        "value": "Low"
+      }
+    },
+    "emit_idx": 177
+  },
+  {
+    "plain_support": 0.9267399267399268,
+    "conditional_support": 0.9030612244897959,
+    "conditional_confidence": 0.21611721611721613,
+    "case_support": 0.21611721611721613,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "unary_constraint",
+      "type": "Init",
+      "events": [
+        "Accepted"
+      ],
+      "n": 1,
+      "activation_condition": {
+        "attribute": "event impact",
+        "operator": "==",
+        "value": "High"
+      }
+    },
+    "emit_idx": 178
+  },
+  {
+    "plain_support": 0.442002442002442,
+    "conditional_support": 0.7194244604316546,
+    "conditional_confidence": 0.1221001221001221,
+    "case_support": 0.1221001221001221,
+    "triggers": [
+      "descriptive",
+      "discriminative"
+    ],
+    "constraint": {
+      "kind": "unary_constraint",
+      "type": "Existence",
+      "events": [
+        "Completed"
+      ],
+      "n": 1,
+      "activation_condition": {
+        "attribute": "event oranization country",
+        "operator": "==",
+        "value": "us"
+      }
+    },
+    "emit_idx": 179
+  },
+  {
+    "plain_support": 0.4346764346764347,
+    "conditional_support": 0.7122302158273381,
+    "conditional_confidence": 0.12087912087912088,
+    "case_support": 0.12087912087912088,
+    "triggers": [
+      "descriptive",
+      "discriminative"
+    ],
+    "constraint": {
+      "kind": "unary_constraint",
+      "type": "End",
+      "events": [
+        "Completed"
+      ],
+      "n": 1,
+      "activation_condition": {
+        "attribute": "event oranization country",
+        "operator": "==",
+        "value": "us"
+      }
+    },
+    "emit_idx": 180
+  }
+]

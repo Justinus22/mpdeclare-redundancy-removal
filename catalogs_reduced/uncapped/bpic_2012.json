@@ -1,0 +1,759 @@
+[
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "W_Completeren aanvraag"
+    ],
+    "target_events": [
+      "O_SENT"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "A_PREACCEPTED"
+    ],
+    "target_events": [
+      "O_SENT"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "A_ACCEPTED"
+    ],
+    "target_events": [
+      "O_SENT"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "A_PARTLYSUBMITTED"
+    ],
+    "target_events": [
+      "O_SENT"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "A_SUBMITTED"
+    ],
+    "target_events": [
+      "O_SENT"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "A_FINALIZED"
+    ],
+    "target_events": [
+      "O_SENT"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_SELECTED"
+    ],
+    "target_events": [
+      "O_SENT"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "A_PREACCEPTED"
+    ],
+    "target_events": [
+      "W_Completeren aanvraag"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "event org:resource",
+      "operator": "==",
+      "value": "112"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "W_Completeren aanvraag"
+    ],
+    "target_events": [
+      "A_ACCEPTED"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "A_SUBMITTED"
+    ],
+    "target_events": [
+      "A_ACCEPTED"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "A_PARTLYSUBMITTED"
+    ],
+    "target_events": [
+      "A_ACCEPTED"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "A_PREACCEPTED"
+    ],
+    "target_events": [
+      "A_ACCEPTED"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "event org:resource",
+      "operator": "==",
+      "value": "112"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "A_PREACCEPTED"
+    ],
+    "target_events": [
+      "A_ACCEPTED"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "A_PREACCEPTED"
+    ],
+    "target_events": [
+      "O_SENT"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "event org:resource",
+      "operator": "==",
+      "value": "112"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "A_PREACCEPTED"
+    ],
+    "target_events": [
+      "O_CREATED"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "event org:resource",
+      "operator": "==",
+      "value": "112"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "W_Completeren aanvraag"
+    ],
+    "target_events": [
+      "A_ACCEPTED"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "event lifecycle:transition",
+      "operator": "==",
+      "value": "COMPLETE"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "W_Completeren aanvraag"
+    ],
+    "target_events": [
+      "O_SENT"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "event lifecycle:transition",
+      "operator": "==",
+      "value": "COMPLETE"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "W_Completeren aanvraag"
+    ],
+    "target_events": [
+      "A_FINALIZED"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "event lifecycle:transition",
+      "operator": "==",
+      "value": "COMPLETE"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "W_Completeren aanvraag"
+    ],
+    "target_events": [
+      "O_SELECTED"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "event lifecycle:transition",
+      "operator": "==",
+      "value": "COMPLETE"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "A_SUBMITTED"
+    ],
+    "target_events": [
+      "A_PARTLYSUBMITTED"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "A_PREACCEPTED"
+    ],
+    "target_events": [
+      "W_Completeren aanvraag"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "A_PREACCEPTED"
+    ],
+    "target_events": [
+      "W_Completeren aanvraag"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event lifecycle:transition",
+      "operator": "==",
+      "value": "SCHEDULE"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "A_PARTLYSUBMITTED"
+    ],
+    "target_events": [
+      "W_Completeren aanvraag"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event lifecycle:transition",
+      "operator": "==",
+      "value": "SCHEDULE"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "A_SUBMITTED"
+    ],
+    "target_events": [
+      "W_Completeren aanvraag"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event lifecycle:transition",
+      "operator": "==",
+      "value": "SCHEDULE"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "A_PREACCEPTED"
+    ],
+    "target_events": [
+      "A_ACCEPTED"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "A_PREACCEPTED"
+    ],
+    "target_events": [
+      "O_SENT"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "A_PREACCEPTED"
+    ],
+    "target_events": [
+      "W_Completeren aanvraag"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "A_PARTLYSUBMITTED"
+    ],
+    "target_events": [
+      "W_Completeren aanvraag"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "A_SUBMITTED"
+    ],
+    "target_events": [
+      "A_PREACCEPTED"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "A_SUBMITTED"
+    ],
+    "target_events": [
+      "W_Completeren aanvraag"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "A_SUBMITTED"
+    ],
+    "target_events": [
+      "A_PARTLYSUBMITTED"
+    ],
+    "activity_activation": "Both",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "A_FINALIZED"
+    ],
+    "target_events": [
+      "O_SENT"
+    ],
+    "activity_activation": "Both",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_SELECTED"
+    ],
+    "target_events": [
+      "O_SENT"
+    ],
+    "activity_activation": "Both",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_SENT"
+    ],
+    "target_events": [
+      "W_Nabellen offertes"
+    ],
+    "activity_activation": "Both",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "W_Completeren aanvraag"
+    ],
+    "target_events": [
+      "O_SENT"
+    ],
+    "activity_activation": "Both",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "W_Completeren aanvraag"
+    ],
+    "target_events": [
+      "O_SELECTED"
+    ],
+    "activity_activation": "Both",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "A_PARTLYSUBMITTED"
+    ],
+    "target_events": [
+      "A_DECLINED"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event org:resource",
+      "operator": "==",
+      "value": "112"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "A_PARTLYSUBMITTED"
+    ],
+    "target_events": [
+      "A_PREACCEPTED"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "A_PARTLYSUBMITTED"
+    ],
+    "target_events": [
+      "A_DECLINED"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "A_ACCEPTED"
+    ],
+    "target_events": [
+      "W_Completeren aanvraag"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "A_SUBMITTED"
+    ],
+    "target_events": [
+      "O_CREATED"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "A_PREACCEPTED"
+    ],
+    "target_events": [
+      "O_CREATED"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Init",
+    "events": [
+      "A_SUBMITTED"
+    ],
+    "n": 1,
+    "activation_condition": null
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Init",
+    "events": [
+      "A_SUBMITTED"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case AMOUNT_REQ",
+      "operator": "==",
+      "value": "5000"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "A_SUBMITTED"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case AMOUNT_REQ",
+      "operator": "==",
+      "value": "10000"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "A_PARTLYSUBMITTED"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case AMOUNT_REQ",
+      "operator": "==",
+      "value": "10000"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "A_PARTLYSUBMITTED"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case AMOUNT_REQ",
+      "operator": "==",
+      "value": "5000"
+    }
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_SENT"
+    ],
+    "target_events": [
+      "W_Nabellen offertes"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_SENT"
+    ],
+    "target_events": [
+      "W_Nabellen offertes"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event lifecycle:transition",
+      "operator": "==",
+      "value": "SCHEDULE"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "W_Completeren aanvraag"
+    ],
+    "target_events": [
+      "A_FINALIZED"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "W_Completeren aanvraag"
+    ],
+    "target_events": [
+      "O_SELECTED"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  }
+]

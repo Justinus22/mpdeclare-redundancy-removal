@@ -1,0 +1,15 @@
+{
+  "catalog": "bpic_2020_request_for_payment",
+  "config": "single-pass",
+  "reduce_in": 975,
+  "kept": 114,
+  "dropped": 861,
+  "held_back": 0,
+  "deferred_kept": 65,
+  "coverage": 0.9333,
+  "redundancy_full": 0.8831,
+  "abort_reason": "growth-cap-trip",
+  "reduce_runtime_ms": 19844,
+  "reduced_records": 114,
+  "completed": true
+}

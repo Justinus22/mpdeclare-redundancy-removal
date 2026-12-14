@@ -1,0 +1,15 @@
+{
+  "catalog": "bpic_2020_travel_permits",
+  "config": "single-pass",
+  "reduce_in": 1497,
+  "kept": 179,
+  "dropped": 1318,
+  "held_back": 0,
+  "deferred_kept": 129,
+  "coverage": 0.9138,
+  "redundancy_full": 0.8804,
+  "abort_reason": "growth-cap-trip",
+  "reduce_runtime_ms": 33522,
+  "reduced_records": 179,
+  "completed": true
+}

@@ -1,0 +1,15 @@
+{
+  "catalog": "bpic_2019",
+  "config": "single-pass",
+  "reduce_in": 1773,
+  "kept": 659,
+  "dropped": 1114,
+  "held_back": 0,
+  "deferred_kept": 595,
+  "coverage": 0.6644,
+  "redundancy_full": 0.6283,
+  "abort_reason": "growth-cap-trip",
+  "reduce_runtime_ms": 3149979,
+  "reduced_records": 659,
+  "completed": true
+}

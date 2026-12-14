@@ -1,0 +1,14 @@
+{
+  "catalog": "bpic_2017_offer_log",
+  "reduce_in": 938,
+  "verdicted": 328,
+  "kept": 26,
+  "dropped": 302,
+  "deferred": 0,
+  "not_reached": 610,
+  "redundancy_full_partial": 0.322,
+  "last_verdict_rel_ms": 925689.759,
+  "reduced_records": 636,
+  "completed": false,
+  "timed_out": true
+}

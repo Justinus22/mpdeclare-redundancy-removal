@@ -1,0 +1,14 @@
+{
+  "catalog": "bpic_2011",
+  "reduce_in": 2359,
+  "verdicted": 791,
+  "kept": 17,
+  "dropped": 774,
+  "deferred": 0,
+  "not_reached": 1568,
+  "redundancy_full_partial": 0.3281,
+  "last_verdict_rel_ms": 210292.812,
+  "reduced_records": 1585,
+  "completed": false,
+  "timed_out": true
+}

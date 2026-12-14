@@ -1,0 +1,15 @@
+{
+  "catalog": "bpic_2013_closed_problems",
+  "config": "revisit",
+  "reduce_in": 595,
+  "kept": 31,
+  "dropped": 564,
+  "held_back": 0,
+  "deferred_kept": 13,
+  "coverage": 0.9782,
+  "redundancy_full": 0.9479,
+  "abort_reason": "growth-cap-trip",
+  "reduce_runtime_ms": 387,
+  "reduced_records": 31,
+  "completed": true
+}

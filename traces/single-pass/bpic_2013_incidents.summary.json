@@ -1,0 +1,15 @@
+{
+  "catalog": "bpic_2013_incidents",
+  "config": "single-pass",
+  "reduce_in": 449,
+  "kept": 120,
+  "dropped": 329,
+  "held_back": 0,
+  "deferred_kept": 100,
+  "coverage": 0.7773,
+  "redundancy_full": 0.7327,
+  "abort_reason": "growth-cap-trip",
+  "reduce_runtime_ms": 146,
+  "reduced_records": 120,
+  "completed": true
+}

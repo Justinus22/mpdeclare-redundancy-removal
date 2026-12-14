@@ -1,0 +1,14 @@
+{
+  "catalog": "bpic_2013_closed_problems",
+  "reduce_in": 595,
+  "verdicted": 14,
+  "kept": 13,
+  "dropped": 1,
+  "deferred": 0,
+  "not_reached": 581,
+  "redundancy_full_partial": 0.0017,
+  "last_verdict_rel_ms": 2975612.03,
+  "reduced_records": 594,
+  "completed": false,
+  "timed_out": true
+}

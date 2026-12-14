@@ -1,0 +1,347 @@
+[
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "Accepted"
+    ],
+    "target_events": [
+      "Completed"
+    ],
+    "activity_activation": "Both",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Init",
+    "events": [
+      "Accepted"
+    ],
+    "n": 1,
+    "activation_condition": null
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Init",
+    "events": [
+      "Accepted"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "event oranization country",
+      "operator": "==",
+      "value": "se"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Init",
+    "events": [
+      "Accepted"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "event impact",
+      "operator": "==",
+      "value": "Low"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "End",
+    "events": [
+      "Completed"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "event oranization country",
+      "operator": "==",
+      "value": "us"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "Accepted"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "event oranization country",
+      "operator": "==",
+      "value": "us"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "Accepted"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "event impact",
+      "operator": "==",
+      "value": "Medium"
+    }
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "Accepted"
+    ],
+    "target_events": [
+      "Completed"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "Accepted"
+    ],
+    "target_events": [
+      "Queued"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "Accepted"
+    ],
+    "target_events": [
+      "Completed"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event org:group",
+      "operator": "==",
+      "value": "Org line C"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "Queued"
+    ],
+    "target_events": [
+      "Accepted"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "event oranization country",
+      "operator": "==",
+      "value": "in"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "Accepted"
+    ],
+    "target_events": [
+      "Completed"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event org:group",
+      "operator": "==",
+      "value": "Org line C"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "Queued"
+    ],
+    "target_events": [
+      "Accepted"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "event oranization country",
+      "operator": "==",
+      "value": "in"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "Queued"
+    ],
+    "target_events": [
+      "Completed"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event org:group",
+      "operator": "==",
+      "value": "Org line C"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "Queued"
+    ],
+    "target_events": [
+      "Accepted"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "event oranization country",
+      "operator": "==",
+      "value": "in"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "Queued"
+    ],
+    "target_events": [
+      "Completed"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "event oranization country",
+      "operator": "==",
+      "value": "in"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "Queued"
+    ],
+    "target_events": [
+      "Completed"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event org:group",
+      "operator": "==",
+      "value": "Org line C"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "Accepted"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "event impact",
+      "operator": "==",
+      "value": "High"
+    }
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "Accepted"
+    ],
+    "target_events": [
+      "Queued"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "event org:group",
+      "operator": "==",
+      "value": "Org line C"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "Accepted"
+    ],
+    "target_events": [
+      "Queued"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "event org:group",
+      "operator": "==",
+      "value": "Org line C"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "Accepted"
+    ],
+    "target_events": [
+      "Queued"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "event org:group",
+      "operator": "==",
+      "value": "Org line C"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "Queued"
+    ],
+    "target_events": [
+      "Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event org:group",
+      "operator": "==",
+      "value": "Org line C"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  }
+]

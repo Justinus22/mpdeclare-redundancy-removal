@@ -1,0 +1,4141 @@
+[
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Created"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Sent (mail and online)"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Returned"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Created"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Sent (mail and online)"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Sent (mail and online)"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Returned"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Cancelled"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": false
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Sent (mail and online)"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Returned"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Cancelled"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Returned"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Returned"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Returned"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Cancelled"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Created"
+    ],
+    "activity_activation": "Both",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Sent (mail and online)"
+    ],
+    "activity_activation": "Both",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Both",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Sent (online only)"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Init",
+    "events": [
+      "O_Create Offer"
+    ],
+    "n": 1,
+    "activation_condition": null
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Init",
+    "events": [
+      "O_Create Offer"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Init",
+    "events": [
+      "O_Create Offer"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case FirstWithdrawalAmount",
+      "operator": "==",
+      "value": 0.0
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Init",
+    "events": [
+      "O_Create Offer"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Init",
+    "events": [
+      "O_Create Offer"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case OfferedAmount",
+      "operator": "==",
+      "value": 5000.0
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Init",
+    "events": [
+      "O_Create Offer"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case NumberOfTerms",
+      "operator": "==",
+      "value": 120
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Init",
+    "events": [
+      "O_Create Offer"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Accepted",
+      "operator": "==",
+      "value": true
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Init",
+    "events": [
+      "O_Create Offer"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "event EventOrigin",
+      "operator": "==",
+      "value": "Offer"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Init",
+    "events": [
+      "O_Create Offer"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "event lifecycle:transition",
+      "operator": "==",
+      "value": "complete"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "End",
+    "events": [
+      "O_Accepted"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Created"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Created"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    }
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Created"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Action",
+      "operator": "==",
+      "value": "statechange"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case FirstWithdrawalAmount",
+      "operator": "==",
+      "value": 0.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case OfferedAmount",
+      "operator": "==",
+      "value": 15000.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case OfferedAmount",
+      "operator": "==",
+      "value": 10000.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case NumberOfTerms",
+      "operator": "==",
+      "value": 120
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Accepted",
+      "operator": "==",
+      "value": false
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Accepted",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event EventOrigin",
+      "operator": "==",
+      "value": "Offer"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event lifecycle:transition",
+      "operator": "==",
+      "value": "complete"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Action",
+      "operator": "==",
+      "value": "statechange"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case FirstWithdrawalAmount",
+      "operator": "==",
+      "value": 0.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case FirstWithdrawalAmount",
+      "operator": "==",
+      "value": 5000.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case OfferedAmount",
+      "operator": "==",
+      "value": 5000.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case NumberOfTerms",
+      "operator": "==",
+      "value": 120
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Accepted",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Accepted",
+      "operator": "==",
+      "value": false
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event EventOrigin",
+      "operator": "==",
+      "value": "Offer"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event lifecycle:transition",
+      "operator": "==",
+      "value": "complete"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Created"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Sent (mail and online)"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Sent (mail and online)"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Returned"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Returned"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Cancelled"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Action",
+      "operator": "==",
+      "value": "statechange"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case FirstWithdrawalAmount",
+      "operator": "==",
+      "value": 0.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case OfferedAmount",
+      "operator": "==",
+      "value": 10000.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case OfferedAmount",
+      "operator": "==",
+      "value": 15000.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case NumberOfTerms",
+      "operator": "==",
+      "value": 120
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Accepted",
+      "operator": "==",
+      "value": false
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Accepted",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event EventOrigin",
+      "operator": "==",
+      "value": "Offer"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event lifecycle:transition",
+      "operator": "==",
+      "value": "complete"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Action",
+      "operator": "==",
+      "value": "statechange"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case FirstWithdrawalAmount",
+      "operator": "==",
+      "value": 0.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case OfferedAmount",
+      "operator": "==",
+      "value": 10000.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case OfferedAmount",
+      "operator": "==",
+      "value": 15000.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case NumberOfTerms",
+      "operator": "==",
+      "value": 120
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Accepted",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Accepted",
+      "operator": "==",
+      "value": false
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event EventOrigin",
+      "operator": "==",
+      "value": "Offer"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event lifecycle:transition",
+      "operator": "==",
+      "value": "complete"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Action",
+      "operator": "==",
+      "value": "statechange"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case FirstWithdrawalAmount",
+      "operator": "==",
+      "value": 0.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case OfferedAmount",
+      "operator": "==",
+      "value": 15000.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case OfferedAmount",
+      "operator": "==",
+      "value": 10000.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case NumberOfTerms",
+      "operator": "==",
+      "value": 120
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Accepted",
+      "operator": "==",
+      "value": false
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Accepted",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event EventOrigin",
+      "operator": "==",
+      "value": "Offer"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event lifecycle:transition",
+      "operator": "==",
+      "value": "complete"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Action",
+      "operator": "==",
+      "value": "statechange"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case FirstWithdrawalAmount",
+      "operator": "==",
+      "value": 0.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case OfferedAmount",
+      "operator": "==",
+      "value": 15000.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case OfferedAmount",
+      "operator": "==",
+      "value": 10000.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case NumberOfTerms",
+      "operator": "==",
+      "value": 120
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Accepted",
+      "operator": "==",
+      "value": false
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Accepted",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event EventOrigin",
+      "operator": "==",
+      "value": "Offer"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event lifecycle:transition",
+      "operator": "==",
+      "value": "complete"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Action",
+      "operator": "==",
+      "value": "statechange"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case FirstWithdrawalAmount",
+      "operator": "==",
+      "value": 5000.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case FirstWithdrawalAmount",
+      "operator": "==",
+      "value": 0.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case OfferedAmount",
+      "operator": "==",
+      "value": 5000.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case NumberOfTerms",
+      "operator": "==",
+      "value": 120
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Accepted",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Accepted",
+      "operator": "==",
+      "value": false
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event EventOrigin",
+      "operator": "==",
+      "value": "Offer"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event lifecycle:transition",
+      "operator": "==",
+      "value": "complete"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Action",
+      "operator": "==",
+      "value": "statechange"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case FirstWithdrawalAmount",
+      "operator": "==",
+      "value": 5000.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case FirstWithdrawalAmount",
+      "operator": "==",
+      "value": 0.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case OfferedAmount",
+      "operator": "==",
+      "value": 5000.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case NumberOfTerms",
+      "operator": "==",
+      "value": 120
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Accepted",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Accepted",
+      "operator": "==",
+      "value": false
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event EventOrigin",
+      "operator": "==",
+      "value": "Offer"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event lifecycle:transition",
+      "operator": "==",
+      "value": "complete"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Action",
+      "operator": "==",
+      "value": "statechange"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case FirstWithdrawalAmount",
+      "operator": "==",
+      "value": 0.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case FirstWithdrawalAmount",
+      "operator": "==",
+      "value": 5000.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case OfferedAmount",
+      "operator": "==",
+      "value": 5000.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case NumberOfTerms",
+      "operator": "==",
+      "value": 120
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Accepted",
+      "operator": "==",
+      "value": false
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Accepted",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event EventOrigin",
+      "operator": "==",
+      "value": "Offer"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event lifecycle:transition",
+      "operator": "==",
+      "value": "complete"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Action",
+      "operator": "==",
+      "value": "statechange"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case FirstWithdrawalAmount",
+      "operator": "==",
+      "value": 0.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case FirstWithdrawalAmount",
+      "operator": "==",
+      "value": 5000.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case OfferedAmount",
+      "operator": "==",
+      "value": 5000.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case NumberOfTerms",
+      "operator": "==",
+      "value": 120
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Accepted",
+      "operator": "==",
+      "value": false
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Accepted",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event EventOrigin",
+      "operator": "==",
+      "value": "Offer"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event lifecycle:transition",
+      "operator": "==",
+      "value": "complete"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Created"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Sent (mail and online)"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Returned"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Cancelled"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Action",
+      "operator": "==",
+      "value": "statechange"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case FirstWithdrawalAmount",
+      "operator": "==",
+      "value": 0.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case OfferedAmount",
+      "operator": "==",
+      "value": 15000.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case OfferedAmount",
+      "operator": "==",
+      "value": 10000.0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case NumberOfTerms",
+      "operator": "==",
+      "value": 120
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Accepted",
+      "operator": "==",
+      "value": false
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Accepted",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event EventOrigin",
+      "operator": "==",
+      "value": "Offer"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Returned"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event lifecycle:transition",
+      "operator": "==",
+      "value": "complete"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Returned"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Returned"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Cancelled"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": false
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Cancelled"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event org:resource",
+      "operator": "==",
+      "value": "User_68"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": false
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case NumberOfTerms",
+      "operator": "==",
+      "value": 60
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event org:resource",
+      "operator": "==",
+      "value": "User_68"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": false
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case NumberOfTerms",
+      "operator": "==",
+      "value": 60
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event org:resource",
+      "operator": "==",
+      "value": "User_68"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Refused"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case NumberOfTerms",
+      "operator": "==",
+      "value": 60
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Create Offer"
+    ],
+    "target_events": [
+      "O_Cancelled"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": false
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Returned"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Returned"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Cancelled"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": false
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Accepted"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Created"
+    ],
+    "target_events": [
+      "O_Cancelled"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": false
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Create Offer"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": false
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Create Offer"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case OfferedAmount",
+      "operator": "==",
+      "value": 15000.0
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Create Offer"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case OfferedAmount",
+      "operator": "==",
+      "value": 10000.0
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Create Offer"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case NumberOfTerms",
+      "operator": "==",
+      "value": 60
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Create Offer"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Accepted",
+      "operator": "==",
+      "value": false
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Created"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": false
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Created"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case FirstWithdrawalAmount",
+      "operator": "==",
+      "value": 0.0
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Created"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case OfferedAmount",
+      "operator": "==",
+      "value": 15000.0
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Created"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case OfferedAmount",
+      "operator": "==",
+      "value": 10000.0
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Created"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case OfferedAmount",
+      "operator": "==",
+      "value": 5000.0
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Created"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case NumberOfTerms",
+      "operator": "==",
+      "value": 60
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Created"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case NumberOfTerms",
+      "operator": "==",
+      "value": 120
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Created"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Accepted",
+      "operator": "==",
+      "value": true
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Created"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Accepted",
+      "operator": "==",
+      "value": false
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Created"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "event EventOrigin",
+      "operator": "==",
+      "value": "Offer"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Created"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "event lifecycle:transition",
+      "operator": "==",
+      "value": "complete"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Sent (mail and online)"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": false
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Sent (mail and online)"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Sent (mail and online)"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case FirstWithdrawalAmount",
+      "operator": "==",
+      "value": 0.0
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Sent (mail and online)"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Sent (mail and online)"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case OfferedAmount",
+      "operator": "==",
+      "value": 15000.0
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Sent (mail and online)"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case OfferedAmount",
+      "operator": "==",
+      "value": 5000.0
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Sent (mail and online)"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case NumberOfTerms",
+      "operator": "==",
+      "value": 120
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Sent (mail and online)"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Accepted",
+      "operator": "==",
+      "value": false
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Sent (mail and online)"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Accepted",
+      "operator": "==",
+      "value": true
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Sent (mail and online)"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "event EventOrigin",
+      "operator": "==",
+      "value": "Offer"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Sent (mail and online)"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "event lifecycle:transition",
+      "operator": "==",
+      "value": "complete"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Returned"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": true
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Returned"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Cancelled"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": false
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "O_Cancelled"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    }
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Returned"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Cancelled"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": false
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Returned"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case CreditScore",
+      "operator": "==",
+      "value": 0
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Cancelled"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": false
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "O_Sent (mail and online)"
+    ],
+    "target_events": [
+      "O_Cancelled"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Selected",
+      "operator": "==",
+      "value": false
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  }
+]

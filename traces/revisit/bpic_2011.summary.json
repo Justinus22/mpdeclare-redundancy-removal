@@ -1,0 +1,15 @@
+{
+  "catalog": "bpic_2011",
+  "config": "revisit",
+  "reduce_in": 2359,
+  "kept": 158,
+  "dropped": 2201,
+  "held_back": 0,
+  "deferred_kept": 139,
+  "coverage": 0.9411,
+  "redundancy_full": 0.933,
+  "abort_reason": "growth-cap-trip",
+  "reduce_runtime_ms": 4133,
+  "reduced_records": 158,
+  "completed": true
+}

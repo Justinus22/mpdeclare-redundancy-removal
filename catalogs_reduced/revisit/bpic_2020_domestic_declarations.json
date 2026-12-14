@@ -1,0 +1,379 @@
+[
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "Declaration REJECTED by EMPLOYEE"
+    ],
+    "target_events": [
+      "Declaration SUBMITTED by EMPLOYEE"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "Declaration REJECTED by EMPLOYEE"
+    ],
+    "target_events": [
+      "Declaration FINAL_APPROVED by SUPERVISOR"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "Declaration REJECTED by EMPLOYEE"
+    ],
+    "target_events": [
+      "Payment Handled"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "Declaration REJECTED by EMPLOYEE"
+    ],
+    "target_events": [
+      "Request Payment"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "Request Payment"
+    ],
+    "target_events": [
+      "Payment Handled"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "Declaration SUBMITTED by EMPLOYEE"
+    ],
+    "target_events": [
+      "Declaration APPROVED by ADMINISTRATION"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "Declaration SUBMITTED by EMPLOYEE"
+    ],
+    "target_events": [
+      "Declaration FINAL_APPROVED by SUPERVISOR"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "Declaration SUBMITTED by EMPLOYEE"
+    ],
+    "target_events": [
+      "Payment Handled"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "Declaration SUBMITTED by EMPLOYEE"
+    ],
+    "target_events": [
+      "Payment Handled"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "Declaration FINAL_APPROVED by SUPERVISOR"
+    ],
+    "target_events": [
+      "Payment Handled"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "Declaration FINAL_APPROVED by SUPERVISOR"
+    ],
+    "target_events": [
+      "Request Payment"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "Declaration APPROVED by ADMINISTRATION"
+    ],
+    "target_events": [
+      "Declaration FINAL_APPROVED by SUPERVISOR"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "Declaration APPROVED by BUDGET OWNER"
+    ],
+    "target_events": [
+      "Declaration FINAL_APPROVED by SUPERVISOR"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "Declaration SUBMITTED by EMPLOYEE"
+    ],
+    "target_events": [
+      "Request Payment"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "Declaration APPROVED by ADMINISTRATION"
+    ],
+    "target_events": [
+      "Payment Handled"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "Declaration APPROVED by BUDGET OWNER"
+    ],
+    "target_events": [
+      "Payment Handled"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "Declaration FINAL_APPROVED by SUPERVISOR"
+    ],
+    "target_events": [
+      "Request Payment"
+    ],
+    "activity_activation": "Both",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "Declaration REJECTED by ADMINISTRATION"
+    ],
+    "target_events": [
+      "Declaration REJECTED by EMPLOYEE"
+    ],
+    "activity_activation": "Both",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "Declaration SUBMITTED by EMPLOYEE"
+    ],
+    "target_events": [
+      "Declaration REJECTED by EMPLOYEE"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Init",
+    "events": [
+      "Declaration SUBMITTED by EMPLOYEE"
+    ],
+    "n": 1,
+    "activation_condition": null
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Init",
+    "events": [
+      "Declaration SUBMITTED by EMPLOYEE"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case BudgetNumber",
+      "operator": "==",
+      "value": "budget 86566"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "End",
+    "events": [
+      "Payment Handled"
+    ],
+    "n": 1,
+    "activation_condition": null
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "End",
+    "events": [
+      "Payment Handled"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case BudgetNumber",
+      "operator": "==",
+      "value": "budget 86566"
+    }
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "Declaration SUBMITTED by EMPLOYEE"
+    ],
+    "target_events": [
+      "Declaration REJECTED by ADMINISTRATION"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "Declaration SUBMITTED by EMPLOYEE"
+    ],
+    "target_events": [
+      "Declaration APPROVED by PRE_APPROVER"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "Declaration FINAL_APPROVED by SUPERVISOR"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case BudgetNumber",
+      "operator": "==",
+      "value": "budget 86566"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "Request Payment"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case BudgetNumber",
+      "operator": "==",
+      "value": "budget 86566"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "Declaration APPROVED by ADMINISTRATION"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case BudgetNumber",
+      "operator": "==",
+      "value": "budget 86566"
+    }
+  }
+]

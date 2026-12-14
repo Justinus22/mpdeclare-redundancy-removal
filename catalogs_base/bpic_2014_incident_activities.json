@@ -1,0 +1,4742 @@
+[
+  {
+    "plain_support": 0.9889501577016327,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.988952291058864,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 0
+  },
+  {
+    "plain_support": 0.9889501577016327,
+    "conditional_support": 0.9861308677098151,
+    "conditional_confidence": 0.6544725041302809,
+    "case_support": 0.9907971511927235,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "Assignment Group",
+        "operator": "==",
+        "value": "TEAM0008"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 1
+  },
+  {
+    "plain_support": 0.9995406706208935,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.999549510897546,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 2
+  },
+  {
+    "plain_support": 0.994435250310302,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.9885018019564098,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 3
+  },
+  {
+    "plain_support": 0.9886926856480787,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.9887163205766261,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 4
+  },
+  {
+    "plain_support": 0.9886926856480787,
+    "conditional_support": 0.9860985387301177,
+    "conditional_confidence": 0.654451048125818,
+    "case_support": 0.9907971511927235,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "Assignment Group",
+        "operator": "==",
+        "value": "TEAM0008"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 5
+  },
+  {
+    "plain_support": 0.9202564256185969,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.9331559979406212,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 6
+  },
+  {
+    "plain_support": 0.9532478278858089,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.9219366741033121,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 7
+  },
+  {
+    "plain_support": 0.5743557834660029,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.5745666723871632,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Assignment"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 8
+  },
+  {
+    "plain_support": 0.8290385564400198,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.8290715634117042,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Assignment"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 9
+  },
+  {
+    "plain_support": 0.8290385564400198,
+    "conditional_support": 0.8557804215698952,
+    "conditional_confidence": 0.567961894136074,
+    "case_support": 0.9043032435215377,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Assignment"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "Assignment Group",
+        "operator": "==",
+        "value": "TEAM0008"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 10
+  },
+  {
+    "plain_support": 0.9992757395378313,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.9996353183456324,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Assignment"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 11
+  },
+  {
+    "plain_support": 0.9992757395378313,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.11210193966005025,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Assignment"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "Assignment Group",
+        "operator": "==",
+        "value": "TEAM0008"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 12
+  },
+  {
+    "plain_support": 0.9404918020641165,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.8287068817573365,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Assignment"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 13
+  },
+  {
+    "plain_support": 0.8288025403909284,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.8288355929294663,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Assignment"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 14
+  },
+  {
+    "plain_support": 0.8288025403909284,
+    "conditional_support": 0.8557480925901979,
+    "conditional_confidence": 0.5679404381316112,
+    "case_support": 0.9043032435215377,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Assignment"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "Assignment Group",
+        "operator": "==",
+        "value": "TEAM0008"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 15
+  },
+  {
+    "plain_support": 0.5723811428952457,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.5230392998112237,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Assignment"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 16
+  },
+  {
+    "plain_support": 0.995778919493923,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.9935858932555346,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 17
+  },
+  {
+    "plain_support": 0.995778919493923,
+    "conditional_support": 0.9751665657177468,
+    "conditional_confidence": 0.10931806350858929,
+    "case_support": 0.9950875235970482,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "Assignment Group",
+        "operator": "==",
+        "value": "TEAM0008"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 18
+  },
+  {
+    "plain_support": 0.8293491502406487,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.8224858417710658,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 19
+  },
+  {
+    "plain_support": 0.9355817363604186,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.8161789943367084,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 20
+  },
+  {
+    "plain_support": 0.8124538174265572,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.8090355242835078,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 21
+  },
+  {
+    "plain_support": 0.5877245573862857,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.5154667925175905,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 22
+  },
+  {
+    "plain_support": 0.7326152723839767,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.7327527029346147,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 23
+  },
+  {
+    "plain_support": 0.7326152723839767,
+    "conditional_support": 0.73370619423251,
+    "conditional_confidence": 0.4869440212843565,
+    "case_support": 0.8233010125278875,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "Assignment Group",
+        "operator": "==",
+        "value": "TEAM0008"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 24
+  },
+  {
+    "plain_support": 0.9994763484028626,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.9996138664836107,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 25
+  },
+  {
+    "plain_support": 0.8458897766142676,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.7323665694182255,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 26
+  },
+  {
+    "plain_support": 0.7324436243482739,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.7325810880384417,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 27
+  },
+  {
+    "plain_support": 0.7324436243482739,
+    "conditional_support": 0.7336738652528126,
+    "conditional_confidence": 0.48692256527989364,
+    "case_support": 0.8233010125278875,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "Assignment Group",
+        "operator": "==",
+        "value": "TEAM0008"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 28
+  },
+  {
+    "plain_support": 0.9931052539710246,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.9950875235970482,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 29
+  },
+  {
+    "plain_support": 0.8430866499549277,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.72766861163549,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 30
+  },
+  {
+    "plain_support": 0.6527560237732529,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.6528659687660889,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 31
+  },
+  {
+    "plain_support": 0.6527560237732529,
+    "conditional_support": 0.7134682529419372,
+    "conditional_confidence": 0.473512562490613,
+    "case_support": 0.8098721469023511,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "Assignment Group",
+        "operator": "==",
+        "value": "TEAM0008"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 32
+  },
+  {
+    "plain_support": 0.999783932429778,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.9998712888278702,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 33
+  },
+  {
+    "plain_support": 0.999783932429778,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.15916322922804949,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "Assignment Group",
+        "operator": "==",
+        "value": "TEAM0008"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 34
+  },
+  {
+    "plain_support": 0.8339263923213388,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.6527372575939592,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 35
+  },
+  {
+    "plain_support": 0.6525414637286244,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.6526729020078943,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 36
+  },
+  {
+    "plain_support": 0.6525414637286244,
+    "conditional_support": 0.7134682529419372,
+    "conditional_confidence": 0.473512562490613,
+    "case_support": 0.8098721469023511,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "Assignment Group",
+        "operator": "==",
+        "value": "TEAM0008"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 37
+  },
+  {
+    "plain_support": 0.5973875466509526,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.79056547108289,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 38
+  },
+  {
+    "plain_support": 0.6237476542551554,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.4433885361249356,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 39
+  },
+  {
+    "plain_support": 0.9869966607739148,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.9893169727132315,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Status Change"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 40
+  },
+  {
+    "plain_support": 0.9869966607739148,
+    "conditional_support": 0.9366901147723066,
+    "conditional_confidence": 0.1490866234531526,
+    "case_support": 0.9913763514673074,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Status Change"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "Assignment Group",
+        "operator": "==",
+        "value": "TEAM0008"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 41
+  },
+  {
+    "plain_support": 0.6466558824116789,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.642032778445169,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Status Change"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 42
+  },
+  {
+    "plain_support": 0.8182367329154412,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.6313712030204222,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Status Change"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 43
+  },
+  {
+    "plain_support": 0.613671184443135,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.7898790114981981,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Status Change"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 44
+  },
+  {
+    "plain_support": 0.6239290635671919,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.6243135404153081,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Status Change"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 45
+  },
+  {
+    "plain_support": 0.6187576126674788,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.42605543161146386,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Status Change"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 46
+  },
+  {
+    "plain_support": 0.6383903311228301,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.731658657971512,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 47
+  },
+  {
+    "plain_support": 0.7950194914761157,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.8500729363308736,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 48
+  },
+  {
+    "plain_support": 0.682255173537559,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.5883387678050455,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 49
+  },
+  {
+    "plain_support": 0.7915575725839297,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.8476488759224301,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 50
+  },
+  {
+    "plain_support": 0.9993425728500356,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.9997425776557405,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Operator Update"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 51
+  },
+  {
+    "plain_support": 0.9993425728500356,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.19203980099502488,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Operator Update"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "Assignment Group",
+        "operator": "==",
+        "value": "TEAM0008"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 52
+  },
+  {
+    "plain_support": 0.7539436469136043,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.45752531319718553,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Operator Update"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 53
+  },
+  {
+    "plain_support": 0.996268656716418,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.9971469023511241,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Operator Update"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 54
+  },
+  {
+    "plain_support": 0.996268656716418,
+    "conditional_support": 0.987879348630644,
+    "conditional_confidence": 0.18971215351812368,
+    "case_support": 0.9979191693839026,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Operator Update"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "Assignment Group",
+        "operator": "==",
+        "value": "TEAM0008"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 55
+  },
+  {
+    "plain_support": 0.7477175067934143,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.45081088038441736,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Operator Update"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 56
+  },
+  {
+    "plain_support": 0.6268513062266745,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.7705079800926721,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Status Change"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 57
+  },
+  {
+    "plain_support": 0.5946936638156746,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.7031491333447744,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Status Change"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 58
+  },
+  {
+    "plain_support": 0.613890061441771,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.4797279903895658,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Status Change"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 59
+  },
+  {
+    "plain_support": 0.5919008552976086,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.7011970139008066,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Status Change"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 60
+  },
+  {
+    "plain_support": 0.9989586346543246,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.9996353183456324,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Reassignment"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 61
+  },
+  {
+    "plain_support": 0.9989586346543246,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.12218686722591843,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Reassignment"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "Assignment Group",
+        "operator": "==",
+        "value": "TEAM0008"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 62
+  },
+  {
+    "plain_support": 0.7153114907273872,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.3994765745666724,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Reassignment"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 63
+  },
+  {
+    "plain_support": 0.9970108957670427,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.9975544877295349,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Reassignment"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 64
+  },
+  {
+    "plain_support": 0.9970108957670427,
+    "conditional_support": 0.9869002525252525,
+    "conditional_confidence": 0.1205862501205284,
+    "case_support": 0.9983267547623134,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Reassignment"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "Assignment Group",
+        "operator": "==",
+        "value": "TEAM0008"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 65
+  },
+  {
+    "plain_support": 0.7107958558982812,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.39269778616783935,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Reassignment"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 66
+  },
+  {
+    "plain_support": 0.6156779756920082,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.43551570276299983,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Operator Update"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 67
+  },
+  {
+    "plain_support": 0.8167199715707179,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.8450961043418569,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Operator Update"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 68
+  },
+  {
+    "plain_support": 0.8167199715707179,
+    "conditional_support": 0.669319022945966,
+    "conditional_confidence": 0.1285358919687278,
+    "case_support": 0.9358803844173674,
+    "triggers": [
+      "discriminative"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Operator Update"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "Assignment Group",
+        "operator": "==",
+        "value": "TEAM0008"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 69
+  },
+  {
+    "plain_support": 0.6939009720282621,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.3534408786682684,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Operator Update"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 70
+  },
+  {
+    "plain_support": 0.5972103766879886,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.7422344259481723,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Operator Update"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 71
+  },
+  {
+    "plain_support": 0.669633972992182,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.8618500085807448,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Operator Update"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 72
+  },
+  {
+    "plain_support": 0.5866040108544577,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.46653509524626735,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Operator Update"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 73
+  },
+  {
+    "plain_support": 0.7814097001253495,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.8097863394542646,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Reassignment"
+      ],
+      "target_events": [
+        "Assignment"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 74
+  },
+  {
+    "plain_support": 0.5329199013195121,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.34408786682684056,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Reassignment"
+      ],
+      "target_events": [
+        "Assignment"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 75
+  },
+  {
+    "plain_support": 0.6248136869655758,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.2480907842800755,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Reassignment"
+      ],
+      "target_events": [
+        "Assignment"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 76
+  },
+  {
+    "plain_support": 0.5869250795487417,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.7338681997597392,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Reassignment"
+      ],
+      "target_events": [
+        "Assignment"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 77
+  },
+  {
+    "plain_support": 0.9995273313685147,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.999828385103827,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Update"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 78
+  },
+  {
+    "plain_support": 0.9995273313685147,
+    "conditional_support": 1.0,
+    "conditional_confidence": 0.12945559695267753,
+    "case_support": 1.0,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Update"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "Assignment Group",
+        "operator": "==",
+        "value": "TEAM0018"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 79
+  },
+  {
+    "plain_support": 0.6133602993714653,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.3153423717178651,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Update"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 80
+  },
+  {
+    "plain_support": 0.9977756770283045,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.9989274068989188,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Update"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 81
+  },
+  {
+    "plain_support": 0.9977756770283045,
+    "conditional_support": 0.9967783505154639,
+    "conditional_confidence": 0.12903853639548463,
+    "case_support": 0.999828385103827,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Update"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "Assignment Group",
+        "operator": "==",
+        "value": "TEAM0018"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 82
+  },
+  {
+    "plain_support": 0.609026139308918,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.29507036210743093,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Update"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 83
+  },
+  {
+    "plain_support": 0.6393748726885906,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.6584220010296894,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 84
+  },
+  {
+    "plain_support": 0.9267138086819878,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.9366311995881242,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 85
+  },
+  {
+    "plain_support": 0.9267138086819878,
+    "conditional_support": 0.7930396149574231,
+    "conditional_confidence": 0.12622274602239245,
+    "case_support": 0.9703320748240948,
+    "triggers": [
+      "descriptive",
+      "discriminative"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "Assignment Group",
+        "operator": "==",
+        "value": "TEAM0008"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 86
+  },
+  {
+    "plain_support": 0.7444067893965938,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.6191436416680968,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 87
+  },
+  {
+    "plain_support": 0.8122176389707326,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.8432941479320405,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 88
+  },
+  {
+    "plain_support": 0.8122176389707326,
+    "conditional_support": 0.668147599654449,
+    "conditional_confidence": 0.10634452956197211,
+    "case_support": 0.9567101424403638,
+    "triggers": [
+      "discriminative"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "Assignment Group",
+        "operator": "==",
+        "value": "TEAM0008"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 89
+  },
+  {
+    "plain_support": 0.5937850024411959,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.4924918482924318,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 90
+  },
+  {
+    "plain_support": 0.6444562899786781,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.703792689205423,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Operator Update"
+      ],
+      "target_events": [
+        "Assignment"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 91
+  },
+  {
+    "plain_support": 0.6444562899786781,
+    "conditional_support": 0.7152109548482606,
+    "conditional_confidence": 0.13734896943852168,
+    "case_support": 0.9488587609404496,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Operator Update"
+      ],
+      "target_events": [
+        "Assignment"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "Assignment Group",
+        "operator": "==",
+        "value": "TEAM0008"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 92
+  },
+  {
+    "plain_support": 0.5415358876152814,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.21213746353183457,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Operator Update"
+      ],
+      "target_events": [
+        "Assignment"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 93
+  },
+  {
+    "plain_support": 0.6347507472760583,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.8673845889823236,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Reassignment"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 94
+  },
+  {
+    "plain_support": 0.5335212051629963,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.42082117727818774,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Reassignment"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 95
+  },
+  {
+    "plain_support": 0.5905325577710885,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.3242234425948172,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Reassignment"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 96
+  },
+  {
+    "plain_support": 0.7304985054478835,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.7899219152222413,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Reassignment"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 97
+  },
+  {
+    "plain_support": 0.6422932371042853,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.22822636004805216,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Reassignment"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 98
+  },
+  {
+    "plain_support": 0.5690675923247517,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.731658657971512,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Reassignment"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 99
+  },
+  {
+    "plain_support": 0.5919331911869226,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.6931096619186545,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Status Change"
+      ],
+      "target_events": [
+        "Operator Update"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 100
+  },
+  {
+    "plain_support": 0.5304412725067638,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.32782735541444996,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Status Change"
+      ],
+      "target_events": [
+        "Operator Update"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 101
+  },
+  {
+    "plain_support": 0.6212129977822776,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.708812424918483,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Reassignment"
+      ],
+      "target_events": [
+        "Operator Update"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 102
+  },
+  {
+    "plain_support": 0.5884683724235963,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.6610820319203707,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Reassignment"
+      ],
+      "target_events": [
+        "Operator Update"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 103
+  },
+  {
+    "plain_support": 0.6041707125352569,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.4990132143470053,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Reassignment"
+      ],
+      "target_events": [
+        "Operator Update"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 104
+  },
+  {
+    "plain_support": 0.5974058280028429,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.7358632229277501,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Operator Update"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 105
+  },
+  {
+    "plain_support": 0.5974058280028429,
+    "conditional_support": 0.7259437453737971,
+    "conditional_confidence": 0.13941009239516702,
+    "case_support": 0.9499528059035525,
+    "triggers": [
+      "descriptive",
+      "discriminative"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Operator Update"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": {
+        "attribute": "Assignment Group",
+        "operator": "==",
+        "value": "TEAM0008"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 106
+  },
+  {
+    "plain_support": 0.514928304851699,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.5447485841771066,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Operator Update"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 107
+  },
+  {
+    "plain_support": 0.514928304851699,
+    "conditional_support": 0.7388621498210539,
+    "conditional_confidence": 0.11759968571989785,
+    "case_support": 0.9581903209198559,
+    "triggers": [
+      "descriptive",
+      "discriminative"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Operator Update"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": {
+        "attribute": "Assignment Group",
+        "operator": "==",
+        "value": "TEAM0008"
+      },
+      "correlation_condition": null
+    },
+    "emit_idx": 108
+  },
+  {
+    "plain_support": 0.5582330441272507,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.37058091642354557,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Operator Update"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 109
+  },
+  {
+    "plain_support": 0.9889501577016327,
+    "conditional_support": 0.8930847297616238,
+    "conditional_confidence": 0.8930847297616238,
+    "case_support": 0.8933198901664664,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 137
+  },
+  {
+    "plain_support": 0.9995406706208935,
+    "conditional_support": 0.8878637189703034,
+    "conditional_confidence": 0.8878637189703034,
+    "case_support": 0.8884074137635146,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 138
+  },
+  {
+    "plain_support": 0.994435250310302,
+    "conditional_support": 0.890380637153496,
+    "conditional_confidence": 0.890380637153496,
+    "case_support": 0.877338252960357,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 139
+  },
+  {
+    "plain_support": 0.9886926856480787,
+    "conditional_support": 0.8930632737571609,
+    "conditional_confidence": 0.8930632737571609,
+    "case_support": 0.8932984383044448,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 140
+  },
+  {
+    "plain_support": 0.9202564256185969,
+    "conditional_support": 0.8284304914824356,
+    "conditional_confidence": 0.8284304914824356,
+    "case_support": 0.8405483095932726,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 141
+  },
+  {
+    "plain_support": 0.9532478278858089,
+    "conditional_support": 0.8595883326437732,
+    "conditional_confidence": 0.8595883326437732,
+    "case_support": 0.829479148790115,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 142
+  },
+  {
+    "plain_support": 0.5743557834660029,
+    "conditional_support": 0.5259295813933529,
+    "conditional_confidence": 0.5259295813933529,
+    "case_support": 0.526149819804359,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Direct",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Assignment"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 143
+  },
+  {
+    "plain_support": 0.8290385564400198,
+    "conditional_support": 0.7606368142124573,
+    "conditional_confidence": 0.7606368142124573,
+    "case_support": 0.7607259310108118,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Assignment"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 144
+  },
+  {
+    "plain_support": 0.9992757395378313,
+    "conditional_support": 0.6570174048842314,
+    "conditional_confidence": 0.6570174048842314,
+    "case_support": 0.794727132315085,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Assignment"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 145
+  },
+  {
+    "plain_support": 0.9404918020641165,
+    "conditional_support": 0.6927978188230239,
+    "conditional_confidence": 0.6927978188230239,
+    "case_support": 0.623798695726789,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Assignment"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 146
+  },
+  {
+    "plain_support": 0.8288025403909284,
+    "conditional_support": 0.7604437101722917,
+    "conditional_confidence": 0.7604437101722917,
+    "case_support": 0.7605328642526171,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Assignment"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 147
+  },
+  {
+    "plain_support": 0.5723811428952457,
+    "conditional_support": 0.5203411052580886,
+    "conditional_confidence": 0.5203411052580886,
+    "case_support": 0.47749699673931695,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Assignment"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 148
+  },
+  {
+    "plain_support": 0.995778919493923,
+    "conditional_support": 0.9019871896430753,
+    "conditional_confidence": 0.9019871896430753,
+    "case_support": 0.8934056976145529,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 149
+  },
+  {
+    "plain_support": 0.8293491502406487,
+    "conditional_support": 0.7578335629980228,
+    "conditional_confidence": 0.7578335629980228,
+    "case_support": 0.7472756135232538,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 150
+  },
+  {
+    "plain_support": 0.9355817363604186,
+    "conditional_support": 0.8498472251316465,
+    "conditional_confidence": 0.8498472251316465,
+    "case_support": 0.7146687832503862,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 151
+  },
+  {
+    "plain_support": 0.8124538174265572,
+    "conditional_support": 0.7397399796297406,
+    "conditional_confidence": 0.7397399796297406,
+    "case_support": 0.7334391625193066,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 152
+  },
+  {
+    "plain_support": 0.5877245573862857,
+    "conditional_support": 0.5274814178085655,
+    "conditional_confidence": 0.5274814178085655,
+    "case_support": 0.4510253990046336,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 153
+  },
+  {
+    "plain_support": 0.7326152723839767,
+    "conditional_support": 0.6594717531701246,
+    "conditional_confidence": 0.6594717531701246,
+    "case_support": 0.6597734683370516,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 154
+  },
+  {
+    "plain_support": 0.9994763484028626,
+    "conditional_support": 0.8996625356374004,
+    "conditional_confidence": 0.8996625356374004,
+    "case_support": 0.9262270465076369,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 155
+  },
+  {
+    "plain_support": 0.8458897766142676,
+    "conditional_support": 0.761425519566318,
+    "conditional_confidence": 0.761425519566318,
+    "case_support": 0.6589797494422516,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 156
+  },
+  {
+    "plain_support": 0.7324436243482739,
+    "conditional_support": 0.6594502971656618,
+    "conditional_confidence": 0.6594502971656618,
+    "case_support": 0.65975201647503,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 157
+  },
+  {
+    "plain_support": 0.9931052539710246,
+    "conditional_support": 0.8940187350904754,
+    "conditional_confidence": 0.8940187350904754,
+    "case_support": 0.9223013557576798,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 158
+  },
+  {
+    "plain_support": 0.8430866499549277,
+    "conditional_support": 0.759017547325916,
+    "conditional_confidence": 0.759017547325916,
+    "case_support": 0.6550326068302729,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 159
+  },
+  {
+    "plain_support": 0.6527560237732529,
+    "conditional_support": 0.59707769219216,
+    "conditional_confidence": 0.59707769219216,
+    "case_support": 0.5972627424060408,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 160
+  },
+  {
+    "plain_support": 0.999783932429778,
+    "conditional_support": 0.7907680219996072,
+    "conditional_confidence": 0.7907680219996072,
+    "case_support": 0.8750429037240433,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 161
+  },
+  {
+    "plain_support": 0.8339263923213388,
+    "conditional_support": 0.6981962119425331,
+    "conditional_confidence": 0.6981962119425331,
+    "case_support": 0.5279088724901322,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 162
+  },
+  {
+    "plain_support": 0.6525414637286244,
+    "conditional_support": 0.59692750016092,
+    "conditional_confidence": 0.59692750016092,
+    "case_support": 0.5971125793718894,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 163
+  },
+  {
+    "plain_support": 0.5973875466509526,
+    "conditional_support": 0.5387350225888823,
+    "conditional_confidence": 0.5387350225888823,
+    "case_support": 0.7479191693839026,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 164
+  },
+  {
+    "plain_support": 0.6237476542551554,
+    "conditional_support": 0.5665473712275808,
+    "conditional_confidence": 0.5665473712275808,
+    "case_support": 0.4007636862879698,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 165
+  },
+  {
+    "plain_support": 0.9869966607739148,
+    "conditional_support": 0.8939108230210175,
+    "conditional_confidence": 0.8939108230210175,
+    "case_support": 0.9164879011498198,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Status Change"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 166
+  },
+  {
+    "plain_support": 0.6466558824116789,
+    "conditional_support": 0.585824695943922,
+    "conditional_confidence": 0.585824695943922,
+    "case_support": 0.5798438304444826,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Status Change"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 167
+  },
+  {
+    "plain_support": 0.8182367329154412,
+    "conditional_support": 0.7411445490825188,
+    "conditional_confidence": 0.7411445490825188,
+    "case_support": 0.5572979234597563,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Status Change"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 168
+  },
+  {
+    "plain_support": 0.613671184443135,
+    "conditional_support": 0.5494205460616775,
+    "conditional_confidence": 0.5494205460616775,
+    "case_support": 0.7370430753389394,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Status Change"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 169
+  },
+  {
+    "plain_support": 0.6239290635671919,
+    "conditional_support": 0.5649152237732911,
+    "conditional_confidence": 0.5649152237732911,
+    "case_support": 0.5636691264801785,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Status Change"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 170
+  },
+  {
+    "plain_support": 0.6187576126674788,
+    "conditional_support": 0.5571036709149064,
+    "conditional_confidence": 0.5571036709149064,
+    "case_support": 0.37399176248498367,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Status Change"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 171
+  },
+  {
+    "plain_support": 0.6383903311228301,
+    "conditional_support": 0.5746554104519839,
+    "conditional_confidence": 0.5746554104519839,
+    "case_support": 0.6638922258452034,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 172
+  },
+  {
+    "plain_support": 0.7950194914761157,
+    "conditional_support": 0.7240065165532088,
+    "conditional_confidence": 0.7240065165532088,
+    "case_support": 0.7977089411360906,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 173
+  },
+  {
+    "plain_support": 0.682255173537559,
+    "conditional_support": 0.6164819944598339,
+    "conditional_confidence": 0.6164819944598339,
+    "case_support": 0.5204436245066072,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 174
+  },
+  {
+    "plain_support": 0.7915575725839297,
+    "conditional_support": 0.7205445976610229,
+    "conditional_confidence": 0.7205445976610229,
+    "case_support": 0.7953921400377553,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 175
+  },
+  {
+    "plain_support": 0.9993425728500356,
+    "conditional_support": 0.728411513859275,
+    "conditional_confidence": 0.728411513859275,
+    "case_support": 0.8850180195640982,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Operator Update"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 176
+  },
+  {
+    "plain_support": 0.7539436469136043,
+    "conditional_support": 0.5905119208451991,
+    "conditional_confidence": 0.5905119208451991,
+    "case_support": 0.34280075510554314,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Operator Update"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 177
+  },
+  {
+    "plain_support": 0.996268656716418,
+    "conditional_support": 0.9044953802416489,
+    "conditional_confidence": 0.9044953802416489,
+    "case_support": 0.935451347176935,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Operator Update"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 178
+  },
+  {
+    "plain_support": 0.7477175067934143,
+    "conditional_support": 0.6836572546143503,
+    "conditional_confidence": 0.6836572546143503,
+    "case_support": 0.38742062811051997,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Operator Update"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 179
+  },
+  {
+    "plain_support": 0.6268513062266745,
+    "conditional_support": 0.5642113533686899,
+    "conditional_confidence": 0.5642113533686899,
+    "case_support": 0.7214475716492191,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Status Change"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 180
+  },
+  {
+    "plain_support": 0.5946936638156746,
+    "conditional_support": 0.5369465293535811,
+    "conditional_confidence": 0.5369465293535811,
+    "case_support": 0.6606958984039815,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Status Change"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 181
+  },
+  {
+    "plain_support": 0.613890061441771,
+    "conditional_support": 0.553222175320107,
+    "conditional_confidence": 0.553222175320107,
+    "case_support": 0.4306461300840913,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Status Change"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 182
+  },
+  {
+    "plain_support": 0.5919008552976086,
+    "conditional_support": 0.5343864548786874,
+    "conditional_confidence": 0.5343864548786874,
+    "case_support": 0.6589153938561867,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Status Change"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 183
+  },
+  {
+    "plain_support": 0.9989586346543246,
+    "conditional_support": 0.7134895381351847,
+    "conditional_confidence": 0.7134895381351847,
+    "case_support": 0.8938561867170071,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Reassignment"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 184
+  },
+  {
+    "plain_support": 0.7153114907273872,
+    "conditional_support": 0.5530966261095651,
+    "conditional_confidence": 0.5530966261095651,
+    "case_support": 0.293697442938047,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Reassignment"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 185
+  },
+  {
+    "plain_support": 0.9970108957670427,
+    "conditional_support": 0.904175103654421,
+    "conditional_confidence": 0.904175103654421,
+    "case_support": 0.9427664321263086,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Reassignment"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 186
+  },
+  {
+    "plain_support": 0.7107958558982812,
+    "conditional_support": 0.6526371556392747,
+    "conditional_confidence": 0.6526371556392747,
+    "case_support": 0.3384460271151536,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Reassignment"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 187
+  },
+  {
+    "plain_support": 0.6156779756920082,
+    "conditional_support": 0.48774415499173895,
+    "conditional_confidence": 0.48774415499173895,
+    "case_support": 0.3088424575253132,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Operator Update"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 188
+  },
+  {
+    "plain_support": 0.8167199715707179,
+    "conditional_support": 0.6882373845060412,
+    "conditional_confidence": 0.6882373845060412,
+    "case_support": 0.7445726789085293,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Operator Update"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 189
+  },
+  {
+    "plain_support": 0.6939009720282621,
+    "conditional_support": 0.5657536330074804,
+    "conditional_confidence": 0.5657536330074804,
+    "case_support": 0.22638149991419254,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Operator Update"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 190
+  },
+  {
+    "plain_support": 0.5972103766879886,
+    "conditional_support": 0.3797974413646056,
+    "conditional_confidence": 0.3797974413646056,
+    "case_support": 0.6596662090269435,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Operator Update"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 191
+  },
+  {
+    "plain_support": 0.669633972992182,
+    "conditional_support": 0.6029850746268657,
+    "conditional_confidence": 0.6029850746268657,
+    "case_support": 0.8165007722670328,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Operator Update"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 192
+  },
+  {
+    "plain_support": 0.5866040108544577,
+    "conditional_support": 0.531791206124385,
+    "conditional_confidence": 0.531791206124385,
+    "case_support": 0.4210785996224472,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Operator Update"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 193
+  },
+  {
+    "plain_support": 0.7814097001253495,
+    "conditional_support": 0.7272972712371035,
+    "conditional_confidence": 0.7272972712371035,
+    "case_support": 0.7818560151021109,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Reassignment"
+      ],
+      "target_events": [
+        "Assignment"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 194
+  },
+  {
+    "plain_support": 0.5329199013195121,
+    "conditional_support": 0.4758391236448408,
+    "conditional_confidence": 0.4758391236448408,
+    "case_support": 0.31000085807448086,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Reassignment"
+      ],
+      "target_events": [
+        "Assignment"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 195
+  },
+  {
+    "plain_support": 0.6248136869655758,
+    "conditional_support": 0.5688306316457592,
+    "conditional_confidence": 0.5688306316457592,
+    "case_support": 0.22554487729534925,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Reassignment"
+      ],
+      "target_events": [
+        "Assignment"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 196
+  },
+  {
+    "plain_support": 0.5869250795487417,
+    "conditional_support": 0.5393115417992479,
+    "conditional_confidence": 0.5393115417992479,
+    "case_support": 0.718208340483954,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Reassignment"
+      ],
+      "target_events": [
+        "Assignment"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 197
+  },
+  {
+    "plain_support": 0.9995273313685147,
+    "conditional_support": 0.8102374464772285,
+    "conditional_confidence": 0.8102374464772285,
+    "case_support": 0.9396130084091299,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Update"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 198
+  },
+  {
+    "plain_support": 0.6133602993714653,
+    "conditional_support": 0.5182565729717947,
+    "conditional_confidence": 0.5182565729717947,
+    "case_support": 0.255126995023168,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Open"
+      ],
+      "target_events": [
+        "Update"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 199
+  },
+  {
+    "plain_support": 0.9977756770283045,
+    "conditional_support": 0.9051604292943335,
+    "conditional_confidence": 0.9051604292943335,
+    "case_support": 0.9566457868542989,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Update"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 200
+  },
+  {
+    "plain_support": 0.609026139308918,
+    "conditional_support": 0.5585490300910052,
+    "conditional_confidence": 0.5585490300910052,
+    "case_support": 0.2543118242663463,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Update"
+      ],
+      "target_events": [
+        "Closed"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 201
+  },
+  {
+    "plain_support": 0.6393748726885906,
+    "conditional_support": 0.39381662630423464,
+    "conditional_confidence": 0.39381662630423464,
+    "case_support": 0.30963617642011326,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 202
+  },
+  {
+    "plain_support": 0.9267138086819878,
+    "conditional_support": 0.49175014731879785,
+    "conditional_confidence": 0.49175014731879785,
+    "case_support": 0.48035009438819287,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 203
+  },
+  {
+    "plain_support": 0.7444067893965938,
+    "conditional_support": 0.4296145782475086,
+    "conditional_confidence": 0.4296145782475086,
+    "case_support": 0.21149390767118587,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 204
+  },
+  {
+    "plain_support": 0.8122176389707326,
+    "conditional_support": 0.23356904340993911,
+    "conditional_confidence": 0.23356904340993911,
+    "case_support": 0.4483010125278874,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 205
+  },
+  {
+    "plain_support": 0.5937850024411959,
+    "conditional_support": 0.16827019730606851,
+    "conditional_confidence": 0.16827019730606851,
+    "case_support": 0.18635232538184315,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 206
+  },
+  {
+    "plain_support": 0.6444562899786781,
+    "conditional_support": 0.5993781094527364,
+    "conditional_confidence": 0.5993781094527364,
+    "case_support": 0.6826411532521023,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Operator Update"
+      ],
+      "target_events": [
+        "Assignment"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 207
+  },
+  {
+    "plain_support": 0.5415358876152814,
+    "conditional_support": 0.501465647166185,
+    "conditional_confidence": 0.501465647166185,
+    "case_support": 0.20224815513986613,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Operator Update"
+      ],
+      "target_events": [
+        "Assignment"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 208
+  },
+  {
+    "plain_support": 0.6347507472760583,
+    "conditional_support": 0.5714010220808022,
+    "conditional_confidence": 0.5714010220808022,
+    "case_support": 0.8295435043761799,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Reassignment"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 209
+  },
+  {
+    "plain_support": 0.5335212051629963,
+    "conditional_support": 0.48637929234944155,
+    "conditional_confidence": 0.48637929234944155,
+    "case_support": 0.3829586408100223,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Reassignment"
+      ],
+      "target_events": [
+        "Caused By CI"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 210
+  },
+  {
+    "plain_support": 0.5905325577710885,
+    "conditional_support": 0.44966389787927485,
+    "conditional_confidence": 0.44966389787927485,
+    "case_support": 0.20447914879011497,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Reassignment"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 211
+  },
+  {
+    "plain_support": 0.7304985054478835,
+    "conditional_support": 0.6448751325812361,
+    "conditional_confidence": 0.6448751325812361,
+    "case_support": 0.7316801098335336,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Reassignment"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 212
+  },
+  {
+    "plain_support": 0.6422932371042853,
+    "conditional_support": 0.5218547863729399,
+    "conditional_confidence": 0.5218547863729399,
+    "case_support": 0.15061352325381844,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Reassignment"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 213
+  },
+  {
+    "plain_support": 0.5690675923247517,
+    "conditional_support": 0.3726159483174236,
+    "conditional_confidence": 0.3726159483174236,
+    "case_support": 0.6710785996224472,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Alternate",
+      "source_events": [
+        "Assignment"
+      ],
+      "target_events": [
+        "Reassignment"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 214
+  },
+  {
+    "plain_support": 0.5919331911869226,
+    "conditional_support": 0.5102167732764747,
+    "conditional_confidence": 0.5102167732764747,
+    "case_support": 0.6697485841771066,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Status Change"
+      ],
+      "target_events": [
+        "Operator Update"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 215
+  },
+  {
+    "plain_support": 0.5304412725067638,
+    "conditional_support": 0.4715551823864167,
+    "conditional_confidence": 0.4715551823864167,
+    "case_support": 0.30882100566329157,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Status Change"
+      ],
+      "target_events": [
+        "Operator Update"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 216
+  },
+  {
+    "plain_support": 0.6212129977822776,
+    "conditional_support": 0.5784977340661459,
+    "conditional_confidence": 0.5784977340661459,
+    "case_support": 0.692401750471941,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Reassignment"
+      ],
+      "target_events": [
+        "Operator Update"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 217
+  },
+  {
+    "plain_support": 0.5884683724235963,
+    "conditional_support": 0.5365849324804548,
+    "conditional_confidence": 0.5365849324804548,
+    "case_support": 0.6426334305817745,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Reassignment"
+      ],
+      "target_events": [
+        "Operator Update"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 218
+  },
+  {
+    "plain_support": 0.6041707125352569,
+    "conditional_support": 0.556683774910991,
+    "conditional_confidence": 0.556683774910991,
+    "case_support": 0.48736485326926376,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Reassignment"
+      ],
+      "target_events": [
+        "Operator Update"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 219
+  },
+  {
+    "plain_support": 0.5974058280028429,
+    "conditional_support": 0.43333333333333335,
+    "conditional_confidence": 0.43333333333333335,
+    "case_support": 0.6199802642869401,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Operator Update"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Source",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 220
+  },
+  {
+    "plain_support": 0.514928304851699,
+    "conditional_support": 0.3761343547436653,
+    "conditional_confidence": 0.3761343547436653,
+    "case_support": 0.4567530461644071,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Operator Update"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Target",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 221
+  },
+  {
+    "plain_support": 0.5582330441272507,
+    "conditional_support": 0.4061666200205243,
+    "conditional_confidence": 0.4061666200205243,
+    "case_support": 0.2829929637892569,
+    "triggers": [
+      "descriptive"
+    ],
+    "constraint": {
+      "kind": "binary_constraint",
+      "type": "Indirect",
+      "source_events": [
+        "Operator Update"
+      ],
+      "target_events": [
+        "Status Change"
+      ],
+      "activity_activation": "Both",
+      "activation_condition": null,
+      "correlation_condition": null
+    },
+    "emit_idx": 222
+  },
+  {
+    "plain_support": 0.8289857559636177,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.8289857559636177,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "unary_constraint",
+      "type": "Existence",
+      "events": [
+        "Assignment"
+      ],
+      "n": 1,
+      "activation_condition": null
+    },
+    "emit_idx": 223
+  },
+  {
+    "plain_support": 0.6525441908357645,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.6525441908357645,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "unary_constraint",
+      "type": "Existence",
+      "events": [
+        "Status Change"
+      ],
+      "n": 1,
+      "activation_condition": null
+    },
+    "emit_idx": 224
+  },
+  {
+    "plain_support": 0.988952291058864,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.988952291058864,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "unary_constraint",
+      "type": "Existence",
+      "events": [
+        "Closed"
+      ],
+      "n": 1,
+      "activation_condition": null
+    },
+    "emit_idx": 225
+  },
+  {
+    "plain_support": 0.579479148790115,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.5806804530633259,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "unary_constraint",
+      "type": "End",
+      "events": [
+        "Closed"
+      ],
+      "n": 1,
+      "activation_condition": null
+    },
+    "emit_idx": 226
+  },
+  {
+    "plain_support": 0.999549510897546,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.999549510897546,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "unary_constraint",
+      "type": "Existence",
+      "events": [
+        "Open"
+      ],
+      "n": 1,
+      "activation_condition": null
+    },
+    "emit_idx": 227
+  },
+  {
+    "plain_support": 0.999549510897546,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.999549510897546,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "unary_constraint",
+      "type": "Init",
+      "events": [
+        "Open"
+      ],
+      "n": 1,
+      "activation_condition": null
+    },
+    "emit_idx": 228
+  },
+  {
+    "plain_support": 0.7326883473485498,
+    "conditional_support": null,
+    "conditional_confidence": null,
+    "case_support": 0.7326883473485498,
+    "triggers": [
+      "plain"
+    ],
+    "constraint": {
+      "kind": "unary_constraint",
+      "type": "Existence",
+      "events": [
+        "Caused By CI"
+      ],
+      "n": 1,
+      "activation_condition": null
+    },
+    "emit_idx": 229
+  }
+]

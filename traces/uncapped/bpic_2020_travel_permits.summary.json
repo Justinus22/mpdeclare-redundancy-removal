@@ -1,0 +1,14 @@
+{
+  "catalog": "bpic_2020_travel_permits",
+  "reduce_in": 1497,
+  "verdicted": 16,
+  "kept": 14,
+  "dropped": 2,
+  "deferred": 0,
+  "not_reached": 1481,
+  "redundancy_full_partial": 0.0013,
+  "last_verdict_rel_ms": 481105.553,
+  "reduced_records": 1495,
+  "completed": false,
+  "timed_out": true
+}

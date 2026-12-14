@@ -1,0 +1,2479 @@
+[
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "natrium vlamfotometrisch"
+    ],
+    "target_events": [
+      "ordertarief"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Diagnosis:1",
+      "operator": "==",
+      "value": "Maligne neoplasma cervix uteri"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "target_events": [
+      "ordertarief"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event org:group",
+      "operator": "==",
+      "value": "Internal Specialisms clinic"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event org:group",
+      "operator": "==",
+      "value": "Obstetrics & Gynaecology clinic"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Number of executions",
+      "operator": "==",
+      "value": 1
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "hemoglobine foto-elektrisch"
+    ],
+    "target_events": [
+      "ordertarief"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "natrium vlamfotometrisch"
+    ],
+    "target_events": [
+      "ordertarief"
+    ],
+    "activity_activation": "Both",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "creatinine"
+    ],
+    "target_events": [
+      "ordertarief"
+    ],
+    "activity_activation": "Both",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "kalium potentiometrisch"
+    ],
+    "target_events": [
+      "ordertarief"
+    ],
+    "activity_activation": "Both",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Both",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "target_events": [
+      "ligdagen - alle spec.beh.kinderg.-reval."
+    ],
+    "activity_activation": "Both",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "190021 klinische opname a002"
+    ],
+    "target_events": [
+      "ligdagen - alle spec.beh.kinderg.-reval."
+    ],
+    "activity_activation": "Both",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "leukocyten tellen elektronisch"
+    ],
+    "target_events": [
+      "ordertarief"
+    ],
+    "activity_activation": "Both",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "trombocyten tellen - elektronisch"
+    ],
+    "target_events": [
+      "ordertarief"
+    ],
+    "activity_activation": "Both",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "End",
+    "events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Treatment code:3",
+      "operator": "==",
+      "value": 101
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "ureum"
+    ],
+    "n": 1,
+    "activation_condition": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": null,
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Specialism code",
+      "operator": "==",
+      "value": 7
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "target_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Diagnosis code:1",
+      "operator": "==",
+      "value": "822"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "target_events": [
+      "ordertarief"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Diagnosis code:1",
+      "operator": "==",
+      "value": "822"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "target_events": [
+      "hemoglobine foto-elektrisch"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Diagnosis code:1",
+      "operator": "==",
+      "value": "822"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "target_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Diagnosis code:1",
+      "operator": "==",
+      "value": "822"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "target_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Diagnosis:1",
+      "operator": "==",
+      "value": "Maligne neoplasma cervix uteri"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "target_events": [
+      "ordertarief"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Diagnosis code:1",
+      "operator": "==",
+      "value": "822"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "target_events": [
+      "ordertarief"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Diagnosis:1",
+      "operator": "==",
+      "value": "Maligne neoplasma cervix uteri"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "target_events": [
+      "hemoglobine foto-elektrisch"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Diagnosis code:1",
+      "operator": "==",
+      "value": "822"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "target_events": [
+      "hemoglobine foto-elektrisch"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Diagnosis:1",
+      "operator": "==",
+      "value": "Maligne neoplasma cervix uteri"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "target_events": [
+      "ligdagen - alle spec.beh.kinderg.-reval."
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Diagnosis code:1",
+      "operator": "==",
+      "value": "822"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "target_events": [
+      "ligdagen - alle spec.beh.kinderg.-reval."
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Diagnosis:1",
+      "operator": "==",
+      "value": "Maligne neoplasma cervix uteri"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Specialism code",
+      "operator": "==",
+      "value": 7
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Specialism code",
+      "operator": "==",
+      "value": 13
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Producer code",
+      "operator": "==",
+      "value": "SIOG"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Producer code",
+      "operator": "==",
+      "value": "SGNA"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Section",
+      "operator": "==",
+      "value": "Section 1"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Section",
+      "operator": "==",
+      "value": "Section 2"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Treatment code:2",
+      "operator": "==",
+      "value": 103
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Specialism code",
+      "operator": "==",
+      "value": 13
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Diagnosis code:1",
+      "operator": "==",
+      "value": "822"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Diagnosis:1",
+      "operator": "==",
+      "value": "Maligne neoplasma cervix uteri"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Specialism code",
+      "operator": "==",
+      "value": 7
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Specialism code",
+      "operator": "==",
+      "value": 13
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Producer code",
+      "operator": "==",
+      "value": "SGNA"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Producer code",
+      "operator": "==",
+      "value": "SIOG"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Section",
+      "operator": "==",
+      "value": "Section 1"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Section",
+      "operator": "==",
+      "value": "Section 2"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Treatment code:2",
+      "operator": "==",
+      "value": 103
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Specialism code",
+      "operator": "==",
+      "value": 13
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Diagnosis code:1",
+      "operator": "==",
+      "value": "822"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Diagnosis:1",
+      "operator": "==",
+      "value": "Maligne neoplasma cervix uteri"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Specialism code",
+      "operator": "==",
+      "value": 13
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Producer code",
+      "operator": "==",
+      "value": "SGNA"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Producer code",
+      "operator": "==",
+      "value": "SIOG"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Section",
+      "operator": "==",
+      "value": "Section 2"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Section",
+      "operator": "==",
+      "value": "Section 1"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Activity code",
+      "operator": "==",
+      "value": "411100"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Treatment code:2",
+      "operator": "==",
+      "value": 103
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Treatment code:1",
+      "operator": "==",
+      "value": 803
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Diagnosis code:2",
+      "operator": "==",
+      "value": "M16"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Specialism code",
+      "operator": "==",
+      "value": 13
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Diagnosis code:1",
+      "operator": "==",
+      "value": "822"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Diagnosis code:1",
+      "operator": "==",
+      "value": "M16"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Diagnosis:1",
+      "operator": "==",
+      "value": "Maligne neoplasma cervix uteri"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Diagnosis code:4",
+      "operator": "==",
+      "value": "106"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Diagnosis:4",
+      "operator": "==",
+      "value": "Gynaecologische tumoren"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "ordertarief"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Specialism code:4",
+      "operator": "==",
+      "value": 61
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Specialism code",
+      "operator": "==",
+      "value": 13
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Producer code",
+      "operator": "==",
+      "value": "SIOG"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Producer code",
+      "operator": "==",
+      "value": "SGNA"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Section",
+      "operator": "==",
+      "value": "Section 2"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Section",
+      "operator": "==",
+      "value": "Section 1"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "event Activity code",
+      "operator": "==",
+      "value": "411100"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Treatment code:2",
+      "operator": "==",
+      "value": 103
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Treatment code:1",
+      "operator": "==",
+      "value": 803
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Diagnosis code:2",
+      "operator": "==",
+      "value": "M16"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Specialism code",
+      "operator": "==",
+      "value": 13
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Diagnosis code:1",
+      "operator": "==",
+      "value": "822"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Diagnosis code:1",
+      "operator": "==",
+      "value": "M16"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Diagnosis:1",
+      "operator": "==",
+      "value": "Maligne neoplasma cervix uteri"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Diagnosis code:4",
+      "operator": "==",
+      "value": "106"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Diagnosis:4",
+      "operator": "==",
+      "value": "Gynaecologische tumoren"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Indirect",
+    "source_events": [
+      "aanname laboratoriumonderzoek"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Specialism code:4",
+      "operator": "==",
+      "value": 61
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "190205 klasse 3b        a205"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Treatment code:2",
+      "operator": "==",
+      "value": 101
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "190205 klasse 3b        a205"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Diagnosis code:2",
+      "operator": "==",
+      "value": "106"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "190205 klasse 3b        a205"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Diagnosis:2",
+      "operator": "==",
+      "value": "Gynaecologische tumoren"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "190205 klasse 3b        a205"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Specialism code:1",
+      "operator": "==",
+      "value": 7
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "190205 klasse 3b        a205"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Specialism code:1",
+      "operator": "==",
+      "value": 13
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "190205 klasse 3b        a205"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Specialism code:2",
+      "operator": "==",
+      "value": 7
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "190205 klasse 3b        a205"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Specialism code:2",
+      "operator": "==",
+      "value": 61
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Treatment code:2",
+      "operator": "==",
+      "value": 101
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Treatment code:1",
+      "operator": "==",
+      "value": 101
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Diagnosis code:2",
+      "operator": "==",
+      "value": "M13"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Diagnosis code:2",
+      "operator": "==",
+      "value": "106"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Specialism code",
+      "operator": "==",
+      "value": 7
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Diagnosis code:1",
+      "operator": "==",
+      "value": "M13"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Treatment code",
+      "operator": "==",
+      "value": 101
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Diagnosis:2",
+      "operator": "==",
+      "value": "maligniteit cervix"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Diagnosis:2",
+      "operator": "==",
+      "value": "Gynaecologische tumoren"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Diagnosis:1",
+      "operator": "==",
+      "value": "maligniteit cervix"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Diagnosis code",
+      "operator": "==",
+      "value": "M13"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Specialism code:1",
+      "operator": "==",
+      "value": 7
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Specialism code:1",
+      "operator": "==",
+      "value": 13
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Specialism code:2",
+      "operator": "==",
+      "value": 7
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Specialism code:2",
+      "operator": "==",
+      "value": 61
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "event lifecycle:transition",
+      "operator": "==",
+      "value": "complete"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Diagnosis code:3",
+      "operator": "==",
+      "value": "106"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Diagnosis:3",
+      "operator": "==",
+      "value": "Gynaecologische tumoren"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Specialism code:3",
+      "operator": "==",
+      "value": 7
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Specialism code:3",
+      "operator": "==",
+      "value": 61
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "differentiele telling automatisch"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Diagnosis code:2",
+      "operator": "==",
+      "value": "106"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "differentiele telling automatisch"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Diagnosis:2",
+      "operator": "==",
+      "value": "Gynaecologische tumoren"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "differentiele telling automatisch"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Specialism code:1",
+      "operator": "==",
+      "value": 13
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "differentiele telling automatisch"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Specialism code:2",
+      "operator": "==",
+      "value": 61
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Treatment code:2",
+      "operator": "==",
+      "value": 101
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Treatment code:1",
+      "operator": "==",
+      "value": 101
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Diagnosis code:2",
+      "operator": "==",
+      "value": "M13"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Diagnosis code:2",
+      "operator": "==",
+      "value": "106"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Specialism code",
+      "operator": "==",
+      "value": 7
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Diagnosis code:1",
+      "operator": "==",
+      "value": "M13"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Treatment code",
+      "operator": "==",
+      "value": 101
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Diagnosis:2",
+      "operator": "==",
+      "value": "Gynaecologische tumoren"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Diagnosis:2",
+      "operator": "==",
+      "value": "maligniteit cervix"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Diagnosis:1",
+      "operator": "==",
+      "value": "maligniteit cervix"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Diagnosis code",
+      "operator": "==",
+      "value": "M16"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Diagnosis code",
+      "operator": "==",
+      "value": "M13"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Specialism code:1",
+      "operator": "==",
+      "value": 7
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Specialism code:1",
+      "operator": "==",
+      "value": 13
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Specialism code:2",
+      "operator": "==",
+      "value": 7
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Specialism code:2",
+      "operator": "==",
+      "value": 61
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "event lifecycle:transition",
+      "operator": "==",
+      "value": "complete"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Treatment code:3",
+      "operator": "==",
+      "value": 101
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Diagnosis code:3",
+      "operator": "==",
+      "value": "106"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Diagnosis:3",
+      "operator": "==",
+      "value": "Gynaecologische tumoren"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Specialism code:3",
+      "operator": "==",
+      "value": 7
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Specialism code:3",
+      "operator": "==",
+      "value": 61
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "ureum"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Treatment code:2",
+      "operator": "==",
+      "value": 101
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "ureum"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Diagnosis code:2",
+      "operator": "==",
+      "value": "106"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "ureum"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Diagnosis:2",
+      "operator": "==",
+      "value": "Gynaecologische tumoren"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "ureum"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Specialism code:1",
+      "operator": "==",
+      "value": 13
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "ureum"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Specialism code:2",
+      "operator": "==",
+      "value": 61
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "ureum"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Diagnosis code:3",
+      "operator": "==",
+      "value": "106"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "ureum"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Diagnosis:3",
+      "operator": "==",
+      "value": "Gynaecologische tumoren"
+    }
+  },
+  {
+    "kind": "unary_constraint",
+    "type": "Existence",
+    "events": [
+      "ureum"
+    ],
+    "n": 1,
+    "activation_condition": {
+      "attribute": "case Specialism code:3",
+      "operator": "==",
+      "value": 61
+    }
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Treatment code:2",
+      "operator": "==",
+      "value": 101
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Treatment code:1",
+      "operator": "==",
+      "value": 101
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Diagnosis code:2",
+      "operator": "==",
+      "value": "M13"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Diagnosis code:1",
+      "operator": "==",
+      "value": "M13"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Diagnosis:2",
+      "operator": "==",
+      "value": "maligniteit cervix"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Diagnosis:1",
+      "operator": "==",
+      "value": "maligniteit cervix"
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Specialism code:1",
+      "operator": "==",
+      "value": 7
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Specialism code:2",
+      "operator": "==",
+      "value": 7
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Treatment code:3",
+      "operator": "==",
+      "value": 101
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Source",
+    "activation_condition": {
+      "attribute": "case Specialism code:3",
+      "operator": "==",
+      "value": 7
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Treatment code:2",
+      "operator": "==",
+      "value": 101
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Treatment code:1",
+      "operator": "==",
+      "value": 101
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Specialism code:1",
+      "operator": "==",
+      "value": 7
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Direct",
+    "source_events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Specialism code:2",
+      "operator": "==",
+      "value": 7
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  },
+  {
+    "kind": "binary_constraint",
+    "type": "Alternate",
+    "source_events": [
+      "administratief tarief       - eerste pol"
+    ],
+    "target_events": [
+      "vervolgconsult poliklinisch"
+    ],
+    "activity_activation": "Target",
+    "activation_condition": {
+      "attribute": "case Treatment code:1",
+      "operator": "==",
+      "value": 101
+    },
+    "time_condition_min_sec": null,
+    "time_condition_max_sec": null
+  }
+]

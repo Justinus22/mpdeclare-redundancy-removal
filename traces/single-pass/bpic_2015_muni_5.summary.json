@@ -1,0 +1,15 @@
+{
+  "catalog": "bpic_2015_muni_5",
+  "config": "single-pass",
+  "reduce_in": 2010,
+  "kept": 1994,
+  "dropped": 16,
+  "held_back": 0,
+  "deferred_kept": 1989,
+  "coverage": 0.0104,
+  "redundancy_full": 0.008,
+  "abort_reason": "growth-cap-trip",
+  "reduce_runtime_ms": 1021,
+  "reduced_records": 1994,
+  "completed": true
+}

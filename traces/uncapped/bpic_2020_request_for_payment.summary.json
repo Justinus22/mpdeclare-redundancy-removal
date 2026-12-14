@@ -1,0 +1,14 @@
+{
+  "catalog": "bpic_2020_request_for_payment",
+  "reduce_in": 975,
+  "verdicted": 38,
+  "kept": 19,
+  "dropped": 19,
+  "deferred": 0,
+  "not_reached": 937,
+  "redundancy_full_partial": 0.0195,
+  "last_verdict_rel_ms": 1181728.801,
+  "reduced_records": 956,
+  "completed": false,
+  "timed_out": true
+}

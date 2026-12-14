@@ -1,0 +1,14 @@
+{
+  "catalog": "bpic_2018",
+  "reduce_in": 3480,
+  "verdicted": 88,
+  "kept": 15,
+  "dropped": 73,
+  "deferred": 0,
+  "not_reached": 3392,
+  "redundancy_full_partial": 0.021,
+  "last_verdict_rel_ms": 3507944.65,
+  "reduced_records": 3407,
+  "completed": false,
+  "timed_out": true
+}

@@ -1,0 +1,14 @@
+{
+  "catalog": "bpic_2015_muni_2",
+  "reduce_in": 2142,
+  "verdicted": 13,
+  "kept": 12,
+  "dropped": 1,
+  "deferred": 0,
+  "not_reached": 2129,
+  "redundancy_full_partial": 0.0005,
+  "last_verdict_rel_ms": 3545707.435,
+  "reduced_records": 2141,
+  "completed": false,
+  "timed_out": true
+}

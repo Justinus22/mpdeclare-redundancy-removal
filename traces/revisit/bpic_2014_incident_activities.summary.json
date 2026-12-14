@@ -1,0 +1,15 @@
+{
+  "catalog": "bpic_2014_incident_activities",
+  "config": "revisit",
+  "reduce_in": 181,
+  "kept": 30,
+  "dropped": 151,
+  "held_back": 0,
+  "deferred_kept": 0,
+  "coverage": 1.0,
+  "redundancy_full": 0.8343,
+  "abort_reason": "growth-cap-trip",
+  "reduce_runtime_ms": 146,
+  "reduced_records": 30,
+  "completed": true
+}

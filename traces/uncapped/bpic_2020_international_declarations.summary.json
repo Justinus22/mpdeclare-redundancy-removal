@@ -1,0 +1,14 @@
+{
+  "catalog": "bpic_2020_international_declarations",
+  "reduce_in": 1112,
+  "verdicted": 544,
+  "kept": 35,
+  "dropped": 509,
+  "deferred": 0,
+  "not_reached": 568,
+  "redundancy_full_partial": 0.4577,
+  "last_verdict_rel_ms": 3517963.829,
+  "reduced_records": 603,
+  "completed": false,
+  "timed_out": true
+}

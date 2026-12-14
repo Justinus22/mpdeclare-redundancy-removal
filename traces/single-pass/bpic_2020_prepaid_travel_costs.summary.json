@@ -1,0 +1,14 @@
+{
+  "catalog": "bpic_2020_prepaid_travel_costs",
+  "reduce_in": 1904,
+  "verdicted": 1654,
+  "kept": 70,
+  "dropped": 782,
+  "deferred": 802,
+  "not_reached": 250,
+  "redundancy_full_partial": 0.4107,
+  "last_verdict_rel_ms": 3559068.51,
+  "reduced_records": 1122,
+  "completed": false,
+  "timed_out": true
+}

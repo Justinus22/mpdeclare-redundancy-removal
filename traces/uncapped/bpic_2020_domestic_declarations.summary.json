@@ -1,0 +1,15 @@
+{
+  "catalog": "bpic_2020_domestic_declarations",
+  "config": "uncapped",
+  "reduce_in": 498,
+  "kept": 29,
+  "dropped": 469,
+  "held_back": 0,
+  "deferred_kept": 0,
+  "coverage": 1.0,
+  "redundancy_full": 0.9418,
+  "abort_reason": null,
+  "reduce_runtime_ms": 242,
+  "reduced_records": 29,
+  "completed": true
+}
